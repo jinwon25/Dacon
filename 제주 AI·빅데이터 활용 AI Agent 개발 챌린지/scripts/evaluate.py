@@ -57,7 +57,7 @@ def main() -> None:
              "- 채점: 질문마다 정답 명세의 항목(데이터·분석 유형·기간·조건·나눔 기준 등)을 비교", ""]
     for set_name, fname in sets.items():
         gold = json.loads((ROOT / "tests" / fname).read_text(encoding="utf-8"))
-        lines += [f"# {set_name} — {len(gold)}문항", ""]
+        lines += [f"## {set_name} — {len(gold)}문항", ""]
         _evaluate(gold, planners, lines)
     out = ROOT / "docs" / "eval_report.md"
     out.write_text("\n".join(lines), encoding="utf-8")
@@ -81,7 +81,8 @@ def _evaluate(gold, planners, lines):
             else:
                 fails.append((g["q"], [k for k, v in res.items() if v is False]))
         el = time.time() - t0
-        lines += [f"## 계획기: {name}", "",
+        planner_title = "규칙 기반" if name == "rules" else "로컬 모델"
+        lines += [f"### {planner_title}", "",
                   f"- 질문 단위 완전 일치: **{full}/{len(gold)} ({full / len(gold) * 100:.0f}%)**",
                   f"- 항목 단위 정확도: {field_ok}/{field_n} ({field_ok / field_n * 100:.0f}%)",
                   f"- 평균 처리 시간: {el / len(gold) * 1000:.0f}ms/질문", ""]
