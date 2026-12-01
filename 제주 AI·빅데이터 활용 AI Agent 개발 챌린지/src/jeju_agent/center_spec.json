@@ -1,0 +1,7060 @@
+{
+ "source": "제주빅데이터센터 데이터 명세서(제주데이터허브 공개 자료)",
+ "url": "https://jejudatahub.net/document/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%AA%85%EC%84%B8%EC%84%9C_kr.xlsx",
+ "version": "v13, 2026.11.04",
+ "collected": "2026-11-08",
+ "datasets": [
+  {
+   "id": "1-01",
+   "category": "경제",
+   "title": "내국인 카드 이용 현황",
+   "description": "- 비씨카드의 지역, 업종, 성별, 연령대별 내국인 카드 이용 현황을 제공합니다. - 기간: 2016년 9월부터 2018년 12월까지 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "기준일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "province",
+     "ko": "도",
+     "type": "STRING",
+     "note": "제주도",
+     "unit": ""
+    },
+    {
+     "en": "city",
+     "ko": "시",
+     "type": "STRING",
+     "note": "전체, 제주시, 서귀포시",
+     "unit": ""
+    },
+    {
+     "en": "emd",
+     "ko": "읍면동",
+     "type": "STRING",
+     "note": "43개 행정동",
+     "unit": ""
+    },
+    {
+     "en": "area_type",
+     "ko": "지역구분",
+     "type": "STRING",
+     "note": "전체, 도시, 읍면",
+     "unit": ""
+    },
+    {
+     "en": "market_type",
+     "ko": "업종",
+     "type": "STRING",
+     "note": "전체, 교통, 문화/레져, 소매, 쇼핑, 숙박, 식음료, 유흥, 기타",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "이용자 구분",
+     "type": "STRING",
+     "note": "내국인관광객, 제주도민",
+     "unit": ""
+    },
+    {
+     "en": "age_group",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "20대미만, 20대, 30대, 40대, 50대, 60대이상",
+     "unit": ""
+    },
+    {
+     "en": "gender",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남, 여",
+     "unit": ""
+    },
+    {
+     "en": "user_count",
+     "ko": "이용자수",
+     "type": "BIGINT",
+     "note": "이용자수 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "usage_count",
+     "ko": "이용건수",
+     "type": "BIGINT",
+     "note": "이용건수 (건)",
+     "unit": "건"
+    },
+    {
+     "en": "usage_cost",
+     "ko": "이용금액",
+     "type": "BIGINT",
+     "note": "이용금액 (원)",
+     "unit": "원"
+    }
+   ]
+  },
+  {
+   "id": "1-02",
+   "category": "경제",
+   "title": "내국인 카드 이용 금액(관광업종)",
+   "description": "- 비씨카드의 주요 관광업종 내국인 인당 이용 금액을 제공합니다. - 기간: 2016년 9월부터 2017년 11월까지 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "기준일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "province",
+     "ko": "시도",
+     "type": "STRING",
+     "note": "제주도",
+     "unit": ""
+    },
+    {
+     "en": "market_type",
+     "ko": "업종",
+     "type": "STRING",
+     "note": "렌트카, 면세점, 특급호텔, 여관/기타숙박업",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "이용자 구분",
+     "type": "STRING",
+     "note": "내국인관광객",
+     "unit": ""
+    },
+    {
+     "en": "amount_per_person",
+     "ko": "인당 이용금액",
+     "type": "BIGINT",
+     "note": "인당 평균 이용금액 (원)",
+     "unit": "원"
+    },
+    {
+     "en": "amount_per_case",
+     "ko": "건당 이용금액",
+     "type": "BIGINT",
+     "note": "건당 평균 이용금액 (원)",
+     "unit": "원"
+    }
+   ]
+  },
+  {
+   "id": "1-03",
+   "category": "경제",
+   "title": "내국인 카드 이용 금액(관광테마)",
+   "description": "- 비씨카드의 주요 관광테마별 내국인 건당, 인당 이용 금액을 제공합니다. - 기간: 2016년 9월부터 2018년 12월까지 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "기준일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "province",
+     "ko": "시도",
+     "type": "STRING",
+     "note": "제주도",
+     "unit": ""
+    },
+    {
+     "en": "market_theme",
+     "ko": "테마",
+     "type": "STRING",
+     "note": "전체, 교통, 문화/레져, 소매, 쇼핑, 숙박, 식음료, 유흥, 기타",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "이용자 구분",
+     "type": "STRING",
+     "note": "내국인관광객",
+     "unit": ""
+    },
+    {
+     "en": "amount_per_person",
+     "ko": "인당 이용금액",
+     "type": "BIGINT",
+     "note": "인당 평균 이용금액 (원)",
+     "unit": "원"
+    },
+    {
+     "en": "amount_per_case",
+     "ko": "건당 이용금액",
+     "type": "BIGINT",
+     "note": "건당 평균 이용금액 (원)",
+     "unit": "원"
+    }
+   ]
+  },
+  {
+   "id": "1-04",
+   "category": "경제",
+   "title": "중국인 카드 이용 현황",
+   "description": "- 비씨카드의 지역, 업종별 중국인 카드 이용 현황을 제공합니다. - 기간: 2016년 9월부터 2018년 12월까지 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "기준일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "province",
+     "ko": "시도",
+     "type": "STRING",
+     "note": "제주도",
+     "unit": ""
+    },
+    {
+     "en": "city",
+     "ko": "시군구",
+     "type": "STRING",
+     "note": "전체, 제주시, 서귀포시",
+     "unit": ""
+    },
+    {
+     "en": "emd",
+     "ko": "읍면동",
+     "type": "STRING",
+     "note": "43개 행정동",
+     "unit": ""
+    },
+    {
+     "en": "area_type",
+     "ko": "지역구분",
+     "type": "STRING",
+     "note": "전체, 도심, 읍면",
+     "unit": ""
+    },
+    {
+     "en": "market_type",
+     "ko": "업종",
+     "type": "STRING",
+     "note": "전체, 교통, 문화/레져, 소매, 쇼핑, 숙박, 식음료, 유흥, 기타",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "이용자 구분",
+     "type": "STRING",
+     "note": "중국인관광객",
+     "unit": ""
+    },
+    {
+     "en": "user_count",
+     "ko": "이용자수",
+     "type": "BIGINT",
+     "note": "이용자수 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "usage_count",
+     "ko": "이용건수",
+     "type": "BIGINT",
+     "note": "이용건수 (건)",
+     "unit": "건"
+    },
+    {
+     "en": "usage_amount",
+     "ko": "이용금액",
+     "type": "BIGINT",
+     "note": "이용금액 (원)",
+     "unit": "원"
+    }
+   ]
+  },
+  {
+   "id": "1-05",
+   "category": "경제",
+   "title": "중국인 카드 이용 금액(관광업종)",
+   "description": "- 비씨카드의 관광업종 중국인 인용 이용 금액을 제공합니다. - 기간: 2016년 9월부터 2017년 11월까지 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "기준일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "province",
+     "ko": "시도",
+     "type": "STRING",
+     "note": "제주도",
+     "unit": ""
+    },
+    {
+     "en": "market_type",
+     "ko": "업종",
+     "type": "STRING",
+     "note": "렌트카, 면세점, 특급호텔, 여관/기타숙박업",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "이용자구분",
+     "type": "STRING",
+     "note": "중국인관광객",
+     "unit": ""
+    },
+    {
+     "en": "amount_per_person",
+     "ko": "인당이용금액",
+     "type": "BIGINT",
+     "note": "인당 평균 이용금액 (원)",
+     "unit": "원"
+    },
+    {
+     "en": "amount_per_case",
+     "ko": "건당이용금액",
+     "type": "BIGINT",
+     "note": "건당 평균 이용금액 (원)",
+     "unit": "원"
+    }
+   ]
+  },
+  {
+   "id": "1-06",
+   "category": "경제",
+   "title": "중국인 카드 이용 금액(관광테마)",
+   "description": "- 비씨카드의 지역, 업종별 중국인 카드 이용 현황을 제공합니다. - 기간: 2016년 9월부터 2018년 12월까지 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "기준일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "province",
+     "ko": "시도",
+     "type": "STRING",
+     "note": "제주도",
+     "unit": ""
+    },
+    {
+     "en": "market_theme",
+     "ko": "업종테마",
+     "type": "STRING",
+     "note": "전체, 교통, 문화/레져, 소매, 쇼핑, 숙박, 식음료, 유흥, 기타",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "이용자구분",
+     "type": "STRING",
+     "note": "중국인관광객",
+     "unit": ""
+    },
+    {
+     "en": "amount_per_person",
+     "ko": "인당이용금액",
+     "type": "BIGINT",
+     "note": "인당 평균 이용금액 (원)",
+     "unit": "원"
+    },
+    {
+     "en": "amount_per_case",
+     "ko": "건당이용금액",
+     "type": "BIGINT",
+     "note": "건당 평균 이용금액 (원)",
+     "unit": "원"
+    }
+   ]
+  },
+  {
+   "id": "1-07",
+   "category": "경제",
+   "title": "카드 이용 현황(읍면동)_v01",
+   "description": "- 비씨카드의 읍면동별 42개 업종별 월별 이용건수 및 이용금액을 제공합니다. - 기간: 2017년 1월 ~ 2025년 6월까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "기준일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "city",
+     "ko": "시군구",
+     "type": "STRING",
+     "note": "제주시, 서귀포시",
+     "unit": ""
+    },
+    {
+     "en": "area_type",
+     "ko": "도심구분",
+     "type": "STRING",
+     "note": "도심, 읍면",
+     "unit": ""
+    },
+    {
+     "en": "bjd",
+     "ko": "법정동",
+     "type": "STRING",
+     "note": "73개 법정동",
+     "unit": ""
+    },
+    {
+     "en": "biz_cd",
+     "ko": "업종코드",
+     "type": "STRING",
+     "note": "42개 업종코드 (6자리)",
+     "unit": ""
+    },
+    {
+     "en": "biz_nm",
+     "ko": "업종명",
+     "type": "STRING",
+     "note": "42개 업종코드 한글명",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "이용자구분",
+     "type": "STRING",
+     "note": "내국인, 법인, 제주도민, 중국, 일본, 동남아, 기타외국",
+     "unit": ""
+    },
+    {
+     "en": "tour_type",
+     "ko": "관광구분",
+     "type": "STRING",
+     "note": "도민, 개별, 단체, NA",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "10, 20, 30, 40, 50, 60, 70, NA",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남성, 여성, 알수없음",
+     "unit": ""
+    },
+    {
+     "en": "user_cnt",
+     "ko": "이용자수",
+     "type": "INT",
+     "note": "이용자수 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "use_cnt",
+     "ko": "이용건수",
+     "type": "INT",
+     "note": "이용건수 (건)",
+     "unit": "건"
+    },
+    {
+     "en": "use_amt",
+     "ko": "이용금액",
+     "type": "BIGINT",
+     "note": "이용금액 (원)",
+     "unit": "원"
+    }
+   ]
+  },
+  {
+   "id": "1-08",
+   "category": "경제",
+   "title": "카드 이용 현황(읍면동)_v02",
+   "description": "- 비씨카드의 읍면동별 42개 업종별 월별 이용건수 및 이용금액을 제공합니다. - 기간: 2023년 8월 ~ 현재까지 월 기준 누적 업데이트 - v01과 v02의 차이(변경된점): 지역구분 컬럼 추가 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "기준일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "dstrct_se",
+     "ko": "지역구분",
+     "type": "STRING",
+     "note": "7개 권역 (제주시 동부, 제주시 중부(동), 제주시 중부(서), 제주시 서부, 서귀포시 동부, 서귀포시 중부, 서귀포시 서부)",
+     "unit": ""
+    },
+    {
+     "en": "city",
+     "ko": "시군구",
+     "type": "STRING",
+     "note": "제주시, 서귀포시",
+     "unit": ""
+    },
+    {
+     "en": "area_type",
+     "ko": "도심구분",
+     "type": "STRING",
+     "note": "도심, 읍면",
+     "unit": ""
+    },
+    {
+     "en": "bjd",
+     "ko": "법정동",
+     "type": "STRING",
+     "note": "73개 법정동",
+     "unit": ""
+    },
+    {
+     "en": "biz_cd",
+     "ko": "업종코드",
+     "type": "STRING",
+     "note": "42개 업종코드 (6자리)",
+     "unit": ""
+    },
+    {
+     "en": "biz_nm",
+     "ko": "업종명",
+     "type": "STRING",
+     "note": "42개 업종코드 한글명",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "이용자구분",
+     "type": "STRING",
+     "note": "내국인, 법인, 제주도민, 중국, 일본, 동남아, 기타외국",
+     "unit": ""
+    },
+    {
+     "en": "tour_type",
+     "ko": "관광구분",
+     "type": "STRING",
+     "note": "도민, 개별, 단체, NA",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "10, 20, 30, 40, 50, 60, 70, NA",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남성, 여성, 알수없음",
+     "unit": ""
+    },
+    {
+     "en": "user_cnt",
+     "ko": "이용자수",
+     "type": "INT",
+     "note": "이용자수 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "use_cnt",
+     "ko": "이용건수",
+     "type": "INT",
+     "note": "이용건수 (건)",
+     "unit": "건"
+    },
+    {
+     "en": "use_amt",
+     "ko": "이용금액",
+     "type": "BIGINT",
+     "note": "이용금액 (원)",
+     "unit": "원"
+    }
+   ]
+  },
+  {
+   "id": "1-09",
+   "category": "경제",
+   "title": "카드 이용 현황(1km격자)",
+   "description": "- 비씨카드의 1km 격자단위 42개 업종별 월별 이용건수 및 이용금액을 제공합니다. - 기간: 2017년 1월 ~ 현재까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "기준일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "city",
+     "ko": "시군구",
+     "type": "STRING",
+     "note": "제주시, 서귀포시",
+     "unit": ""
+    },
+    {
+     "en": "area_type",
+     "ko": "도심구분",
+     "type": "STRING",
+     "note": "도심, 읍면",
+     "unit": ""
+    },
+    {
+     "en": "bjd",
+     "ko": "법정동",
+     "type": "STRING",
+     "note": "73개 법정동",
+     "unit": ""
+    },
+    {
+     "en": "grid_1km",
+     "ko": "격자코드",
+     "type": "STRING",
+     "note": "1km 격자코드",
+     "unit": ""
+    },
+    {
+     "en": "biz_cd",
+     "ko": "업종코드",
+     "type": "STRING",
+     "note": "42개 업종코드 (6자리)",
+     "unit": ""
+    },
+    {
+     "en": "biz_nm",
+     "ko": "업종명",
+     "type": "STRING",
+     "note": "42개 업종코드 한글명",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "이용자구분",
+     "type": "STRING",
+     "note": "내국인, 법인, 제주도민, 중국, 일본, 동남아, 기타외국",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "10, 20, 30, 40, 50, 60, 70, NA",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남성, 여성, 알수없음",
+     "unit": ""
+    },
+    {
+     "en": "user_cnt",
+     "ko": "이용자수",
+     "type": "STRING",
+     "note": "이용자수 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "use_cnt",
+     "ko": "이용건수",
+     "type": "STRING",
+     "note": "이용건수 (건)",
+     "unit": "건"
+    },
+    {
+     "en": "use_amt",
+     "ko": "이용금액",
+     "type": "STRING",
+     "note": "이용금액 (원)",
+     "unit": "원"
+    }
+   ]
+  },
+  {
+   "id": "1-10",
+   "category": "경제",
+   "title": "카드 이용 현황(500m격자)",
+   "description": "- 비씨카드의 500m격자단위 42개 업종별 월별 이용건수 및 이용금액을 제공합니다. - 기간: 2017년 1월 ~ 현재까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "기준일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "city",
+     "ko": "시군구",
+     "type": "STRING",
+     "note": "제주시, 서귀포시",
+     "unit": ""
+    },
+    {
+     "en": "area_type",
+     "ko": "도심구분",
+     "type": "STRING",
+     "note": "도심, 읍면",
+     "unit": ""
+    },
+    {
+     "en": "bjd",
+     "ko": "법정동",
+     "type": "STRING",
+     "note": "73개 법정동",
+     "unit": ""
+    },
+    {
+     "en": "grid_500m",
+     "ko": "격자코드",
+     "type": "STRING",
+     "note": "500m 격자코드",
+     "unit": ""
+    },
+    {
+     "en": "biz_cd",
+     "ko": "업종코드",
+     "type": "STRING",
+     "note": "42개 업종코드 (6자리)",
+     "unit": ""
+    },
+    {
+     "en": "biz_nm",
+     "ko": "업종명",
+     "type": "STRING",
+     "note": "42개 업종코드 한글명",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "이용자구분",
+     "type": "STRING",
+     "note": "내국인, 법인, 제주도민, 중국, 일본, 동남아, 기타외국",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "10, 20, 30, 40, 50, 60, 70, NA",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남성, 여성, 알수없음",
+     "unit": ""
+    },
+    {
+     "en": "user_cnt",
+     "ko": "이용자수",
+     "type": "STRING",
+     "note": "이용자수 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "use_cnt",
+     "ko": "이용건수",
+     "type": "STRING",
+     "note": "이용건수 (건)",
+     "unit": "건"
+    },
+    {
+     "en": "use_amt",
+     "ko": "이용금액",
+     "type": "STRING",
+     "note": "이용금액 (원)",
+     "unit": "원"
+    }
+   ]
+  },
+  {
+   "id": "1-11",
+   "category": "경제",
+   "title": "카드 이용 현황(요일별)_v01",
+   "description": "- 비씨카드의 42개 업종별, 요일별 이용건수 및 이용금액을 제공합니다. - 기간: 2017년 1월 ~ 2025년 6월까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "기준일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "area_type",
+     "ko": "지역구분",
+     "type": "STRING",
+     "note": "제주시, 제주시 동부, 제주시 서부, 서귀포시, 서귀포시 동부, 서귀포시 서부",
+     "unit": ""
+    },
+    {
+     "en": "biz_cd",
+     "ko": "업종코드",
+     "type": "STRING",
+     "note": "42개 업종코드 (6자리)",
+     "unit": ""
+    },
+    {
+     "en": "biz_nm",
+     "ko": "업종명",
+     "type": "STRING",
+     "note": "42개 업종코드 한글명",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "이용자구분",
+     "type": "STRING",
+     "note": "내국인, 제주도민, 법인, 중국, 일본, 동남아, 기타외국",
+     "unit": ""
+    },
+    {
+     "en": "tour_type",
+     "ko": "관광구분",
+     "type": "STRING",
+     "note": "개별, 단체, 도민, NA",
+     "unit": ""
+    },
+    {
+     "en": "week",
+     "ko": "요일구분",
+     "type": "STRING",
+     "note": "월~일요일, 공휴일",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "10, 20, 30, 40, 50, 60, 70, NA",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남성, 여성, 알수없음",
+     "unit": ""
+    },
+    {
+     "en": "user_cnt",
+     "ko": "이용자수",
+     "type": "INT",
+     "note": "이용자수(명)",
+     "unit": "명"
+    },
+    {
+     "en": "use_cnt",
+     "ko": "이용건수",
+     "type": "INT",
+     "note": "이용건수(건)",
+     "unit": "건"
+    },
+    {
+     "en": "use_amt",
+     "ko": "이용금액",
+     "type": "BIGINT",
+     "note": "이용금액(원)",
+     "unit": "원"
+    }
+   ]
+  },
+  {
+   "id": "1-12",
+   "category": "경제",
+   "title": "카드 이용 현황(요일별)_v02",
+   "description": "- 비씨카드의 42개 업종별, 요일별 이용건수 및 이용금액을 제공합니다. - 기간: 2023년 8월 ~ 현재까지 월 기준 누적 업데이트 - v01과 v02의 차이(변경된점): 법정동 컬럼 추가, 지역구분 데이터 변경(기존 6개에서 7개) - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "기준일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "dstrct_se",
+     "ko": "지역구분",
+     "type": "STRING",
+     "note": "7개 권역 (제주시 동부, 제주시 중부(동), 제주시 중부(서), 제주시 서부, 서귀포시 동부, 서귀포시 중부, 서귀포시 서부)",
+     "unit": ""
+    },
+    {
+     "en": "bjd",
+     "ko": "법정동",
+     "type": "STRING",
+     "note": "73개 법정동",
+     "unit": ""
+    },
+    {
+     "en": "biz_cd",
+     "ko": "업종코드",
+     "type": "STRING",
+     "note": "42개 업종코드 (6자리)",
+     "unit": ""
+    },
+    {
+     "en": "biz_nm",
+     "ko": "업종명",
+     "type": "STRING",
+     "note": "42개 업종코드 한글명",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "이용자구분",
+     "type": "STRING",
+     "note": "내국인, 제주도민, 법인, 중국, 일본, 동남아, 기타외국",
+     "unit": ""
+    },
+    {
+     "en": "tour_type",
+     "ko": "관광구분",
+     "type": "STRING",
+     "note": "개별, 단체, 도민, NA",
+     "unit": ""
+    },
+    {
+     "en": "week",
+     "ko": "요일구분",
+     "type": "STRING",
+     "note": "월~일요일, 공휴일",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "10, 20, 30, 40, 50, 60, 70, NA",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남성, 여성, 알수없음",
+     "unit": ""
+    },
+    {
+     "en": "user_cnt",
+     "ko": "이용자수",
+     "type": "INT",
+     "note": "이용자수(명)",
+     "unit": "명"
+    },
+    {
+     "en": "use_cnt",
+     "ko": "이용건수",
+     "type": "INT",
+     "note": "이용건수(건)",
+     "unit": "건"
+    },
+    {
+     "en": "use_amt",
+     "ko": "이용금액",
+     "type": "BIGINT",
+     "note": "이용금액(원)",
+     "unit": "원"
+    }
+   ]
+  },
+  {
+   "id": "1-13",
+   "category": "경제",
+   "title": "카드 이용 현황(시간대)_v01",
+   "description": "- 비씨카드의 42개 업종별, 시간대별 이용건수 및 이용금액을 제공합니다. - 기간: 2017년 1월 ~ 2025년 6월까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "기준일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "area_type",
+     "ko": "지역구분",
+     "type": "STRING",
+     "note": "제주시, 제주시 동부, 제주시 서부, 서귀포시, 서귀포시 동부, 서귀포시 서부",
+     "unit": ""
+    },
+    {
+     "en": "biz_cd",
+     "ko": "업종코드",
+     "type": "STRING",
+     "note": "42개 업종코드 (6자리)",
+     "unit": ""
+    },
+    {
+     "en": "biz_nm",
+     "ko": "업종명",
+     "type": "STRING",
+     "note": "42개 업종코드 한글명",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "이용자구분",
+     "type": "STRING",
+     "note": "내국인, 법인, 제주도민, 중국, 일본, 동남아, 기타외국",
+     "unit": ""
+    },
+    {
+     "en": "tour_type",
+     "ko": "관광구분",
+     "type": "STRING",
+     "note": "개별, 단체, 도민, NA",
+     "unit": ""
+    },
+    {
+     "en": "time",
+     "ko": "시간대",
+     "type": "STRING",
+     "note": "오전, 점심, 오후, 저녁, 밤",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "10, 20, 30, 40, 50, 60, 70, NA",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남성, 여성, 알수없음",
+     "unit": ""
+    },
+    {
+     "en": "user_cnt",
+     "ko": "이용자수",
+     "type": "INT",
+     "note": "이용자수 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "use_cnt",
+     "ko": "이용건수",
+     "type": "INT",
+     "note": "이용건수 (건)",
+     "unit": "건"
+    },
+    {
+     "en": "use_amt",
+     "ko": "이용금액",
+     "type": "BIGINT",
+     "note": "이용금액 (원)",
+     "unit": "원"
+    }
+   ]
+  },
+  {
+   "id": "1-14",
+   "category": "경제",
+   "title": "카드 이용 현황(시간대)_v02",
+   "description": "- 비씨카드의 42개 업종별, 시간대별 이용건수 및 이용금액을 제공합니다. - 기간: 2023년 8월 ~ 현재까지 월 기준 누적 업데이트 - v01과 v02의 차이(변경된점): 법정동 컬럼 추가, 지역구분 데이터 변경(기존 6개에서 7개) - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "기준일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "dstrct_se",
+     "ko": "지역구분",
+     "type": "STRING",
+     "note": "7개 권역 (제주시 동부, 제주시 중부(동), 제주시 중부(서), 제주시 서부, 서귀포시 동부, 서귀포시 중부, 서귀포시 서부)",
+     "unit": ""
+    },
+    {
+     "en": "bjd",
+     "ko": "법정동",
+     "type": "STRING",
+     "note": "73개 법정동",
+     "unit": ""
+    },
+    {
+     "en": "biz_cd",
+     "ko": "업종코드",
+     "type": "STRING",
+     "note": "42개 업종코드 (6자리)",
+     "unit": ""
+    },
+    {
+     "en": "biz_nm",
+     "ko": "업종명",
+     "type": "STRING",
+     "note": "42개 업종코드 한글명",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "이용자구분",
+     "type": "STRING",
+     "note": "내국인, 법인, 제주도민, 중국, 일본, 동남아, 기타외국",
+     "unit": ""
+    },
+    {
+     "en": "tour_type",
+     "ko": "관광구분",
+     "type": "STRING",
+     "note": "개별, 단체, 도민, NA",
+     "unit": ""
+    },
+    {
+     "en": "time",
+     "ko": "시간대",
+     "type": "STRING",
+     "note": "오전, 점심, 오후, 저녁, 밤",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "10, 20, 30, 40, 50, 60, 70, NA",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남성, 여성, 알수없음",
+     "unit": ""
+    },
+    {
+     "en": "user_cnt",
+     "ko": "이용자수",
+     "type": "INT",
+     "note": "이용자수 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "use_cnt",
+     "ko": "이용건수",
+     "type": "INT",
+     "note": "이용건수 (건)",
+     "unit": "건"
+    },
+    {
+     "en": "use_amt",
+     "ko": "이용금액",
+     "type": "BIGINT",
+     "note": "이용금액 (원)",
+     "unit": "원"
+    }
+   ]
+  },
+  {
+   "id": "1-15",
+   "category": "경제",
+   "title": "카드 이용 현황(골프장)_v01",
+   "description": "- 비씨카드의 권역별 골프장 이용건수 및 이용금액을 제공합니다. - 기간: 2017년 1월 ~ 2025년 6월까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "기준일자",
+     "unit": ""
+    },
+    {
+     "en": "area_type",
+     "ko": "지역구분",
+     "type": "STRING",
+     "note": "제주시, 제주시 동부, 제주시 서부, 서귀포시, 서귀포시 동부, 서귀포시 서부",
+     "unit": ""
+    },
+    {
+     "en": "biz_cd",
+     "ko": "업종코드",
+     "type": "STRING",
+     "note": "업종코드 (R91121)",
+     "unit": ""
+    },
+    {
+     "en": "biz_nm",
+     "ko": "업종명",
+     "type": "STRING",
+     "note": "업종코드 한글명 (골프장)",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "이용자구분",
+     "type": "STRING",
+     "note": "내국인, 제주도민, 법인, 중국, 일본, 동남아, 기타외국",
+     "unit": ""
+    },
+    {
+     "en": "tour_type",
+     "ko": "관광구분",
+     "type": "STRING",
+     "note": "개별, 단체, 도민, NA",
+     "unit": ""
+    },
+    {
+     "en": "week",
+     "ko": "요일구분",
+     "type": "STRING",
+     "note": "월~일요일, 공휴일",
+     "unit": ""
+    },
+    {
+     "en": "time",
+     "ko": "시간대",
+     "type": "STRING",
+     "note": "오전, 점심, 오후, 저녁, 밤",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "10, 20, 30, 40, 50, 60, 70, NA",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남성, 여성, 알수없음",
+     "unit": ""
+    },
+    {
+     "en": "user_cnt",
+     "ko": "이용자수",
+     "type": "INT",
+     "note": "이용자수 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "use_cnt",
+     "ko": "이용건수",
+     "type": "INT",
+     "note": "이용건수 (건)",
+     "unit": "건"
+    },
+    {
+     "en": "use_amt",
+     "ko": "이용금액",
+     "type": "BIGINT",
+     "note": "이용금액 (원)",
+     "unit": "원"
+    }
+   ]
+  },
+  {
+   "id": "1-16",
+   "category": "경제",
+   "title": "카드 이용 현황(골프장)_v02",
+   "description": "- 비씨카드의 권역별 골프장 이용건수 및 이용금액을 제공합니다. - 기간: 2023년 8월 ~ 현재까지 월 기준 누적 업데이트 - v01과 v02의 차이(변경된점): 법정동 컬럼 추가, 지역구분 데이터 변경(기존 6개에서 7개) - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "기준일자",
+     "unit": ""
+    },
+    {
+     "en": "dstrct_se",
+     "ko": "지역구분",
+     "type": "STRING",
+     "note": "7개 권역 (제주시 동부, 제주시 중부(동), 제주시 중부(서), 제주시 서부, 서귀포시 동부, 서귀포시 중부, 서귀포시 서부)",
+     "unit": ""
+    },
+    {
+     "en": "bjd",
+     "ko": "법정동",
+     "type": "STRING",
+     "note": "73개 법정동",
+     "unit": ""
+    },
+    {
+     "en": "biz_cd",
+     "ko": "업종코드",
+     "type": "STRING",
+     "note": "업종코드 (R91121)",
+     "unit": ""
+    },
+    {
+     "en": "biz_nm",
+     "ko": "업종명",
+     "type": "STRING",
+     "note": "업종코드 한글명 (골프장)",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "이용자구분",
+     "type": "STRING",
+     "note": "내국인, 제주도민, 법인, 중국, 일본, 동남아, 기타외국",
+     "unit": ""
+    },
+    {
+     "en": "tour_type",
+     "ko": "관광구분",
+     "type": "STRING",
+     "note": "개별, 단체, 도민",
+     "unit": ""
+    },
+    {
+     "en": "week",
+     "ko": "요일구분",
+     "type": "STRING",
+     "note": "월~일요일, 공휴일",
+     "unit": ""
+    },
+    {
+     "en": "time",
+     "ko": "시간대",
+     "type": "STRING",
+     "note": "오전, 점심, 오후, 저녁, 밤",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "10, 20, 30, 40, 50, 60, 70, NA",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남성, 여성, 알수없음",
+     "unit": ""
+    },
+    {
+     "en": "user_cnt",
+     "ko": "이용자수",
+     "type": "INT",
+     "note": "이용자수 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "use_cnt",
+     "ko": "이용건수",
+     "type": "INT",
+     "note": "이용건수 (건)",
+     "unit": "건"
+    },
+    {
+     "en": "use_amt",
+     "ko": "이용금액",
+     "type": "BIGINT",
+     "note": "이용금액 (원)",
+     "unit": "원"
+    }
+   ]
+  },
+  {
+   "id": "1-17",
+   "category": "경제",
+   "title": "제주도 내 업종별 매장 수",
+   "description": "- 비씨카드의 제주도 내 42개 업종별 매장 수를 제공합니다. - 기간: 2017년 1월 ~ 현재까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "기준일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "city",
+     "ko": "시군구",
+     "type": "STRING",
+     "note": "제주시, 서귀포시",
+     "unit": ""
+    },
+    {
+     "en": "owner_gb",
+     "ko": "매장주 구분",
+     "type": "STRING",
+     "note": "내국인 개인, 제주도민 개인, 법인, 외국인, NA",
+     "unit": ""
+    },
+    {
+     "en": "biz_cd",
+     "ko": "업종코드",
+     "type": "STRING",
+     "note": "42개 업종코드 (6자리)",
+     "unit": ""
+    },
+    {
+     "en": "biz_nm",
+     "ko": "업종명",
+     "type": "STRING",
+     "note": "42개 업종코드 한글명",
+     "unit": ""
+    },
+    {
+     "en": "store_cnt",
+     "ko": "매장수",
+     "type": "INT",
+     "note": "매장수",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "1-18",
+   "category": "경제",
+   "title": "외식업 포스 이용 현황",
+   "description": "- 제주도전지역 POS 음식업종별 월별 총매출액, 표본수, 총이용건수를 제공합니다. - 기간: 2018년 11월 ~ 현재까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(나이스지니데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "biz_mid_cd",
+     "ko": "중분류업종코드",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_mid_nm",
+     "ko": "중분류업종명",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_small_cd",
+     "ko": "소분류업종코드",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_small_nm",
+     "ko": "소분류업종명",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "sale_amt",
+     "ko": "총매출액",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "store_cnt",
+     "ko": "표본수",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "use_cnt",
+     "ko": "이용건수",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "1-19",
+   "category": "경제",
+   "title": "외식업 포스 이용 현황(읍면동)",
+   "description": "- 읍면동별 POS 음식업종별 월별 총매출액, 표본수, 총이용건수를 제공합니다. - 기간: 2018년 11월 ~ 현재까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(나이스지니데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "city_cd",
+     "ko": "시군구코드",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "city_nm",
+     "ko": "시군구명",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "bjd_cd",
+     "ko": "법정동코드",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "bjd_nm",
+     "ko": "법정동명",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "biz_mid_cd",
+     "ko": "중분류업종코드",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_mid_nm",
+     "ko": "중분류업종명",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_small_cd",
+     "ko": "소분류업종코드",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_small_nm",
+     "ko": "소분류업종명",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "sale_amt",
+     "ko": "총매출액",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "store_cnt",
+     "ko": "표본수",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "use_cnt",
+     "ko": "이용건수",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "1-20",
+   "category": "경제",
+   "title": "외식업 포스 이용 현황(500m격자)",
+   "description": "- 500m격자단위 POS 음식업종별 월별 총매출액, 표본수, 총이용건수를 제공합니다. - 기간: 2018년 11월 ~ 현재까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(나이스지니데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "grid_500",
+     "ko": "500m 격자코드",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "biz_mid_cd",
+     "ko": "중분류업종코드",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_mid_nm",
+     "ko": "중분류업종명",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_small_cd",
+     "ko": "소분류업종코드",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_small_nm",
+     "ko": "소분류업종명",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "sale_amt",
+     "ko": "총매출액",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "store_cnt",
+     "ko": "표본수",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "use_cnt",
+     "ko": "이용건수",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "1-21",
+   "category": "경제",
+   "title": "외식업 포스 고객 이용 현황",
+   "description": "- 제주도전지역 POS 음식업종별 월별 성별, 연령대별, 요일별, 시간대별 이용건수를 제공합니다. - 기간: 2018년 11월 ~ 현재까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(나이스지니데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "biz_mid_cd",
+     "ko": "중분류업종코드",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_mid_nm",
+     "ko": "중분류업종명",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_small_cd",
+     "ko": "소분류업종코드",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_small_nm",
+     "ko": "소분류업종명",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "week",
+     "ko": "요일",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "time",
+     "ko": "시간대",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "user_cnt",
+     "ko": "이용자수",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "use_cnt",
+     "ko": "이용건수",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "use_amt",
+     "ko": "이용금액",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "1-22",
+   "category": "경제",
+   "title": "외식업 포스 고객 이용 현황(읍면동)",
+   "description": "- 읍면동별 POS 음식업종별 월별 성별, 연령대별, 요일별, 시간대별 이용건수를 제공합니다. - 기간: 2018년 11월 ~ 현재까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(나이스지니데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "city_cd",
+     "ko": "시군구코드",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "city_nm",
+     "ko": "시군구명",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "bjd_cd",
+     "ko": "법정동코드",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "bjd_nm",
+     "ko": "법정동명",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "biz_mid_cd",
+     "ko": "중분류업종코드",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_mid_nm",
+     "ko": "중분류업종명",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_small_cd",
+     "ko": "소분류업종코드",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_small_nm",
+     "ko": "소분류업종명",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "week",
+     "ko": "요일",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "time",
+     "ko": "시간대",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "user_cnt",
+     "ko": "이용자수",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "use_cnt",
+     "ko": "이용건수",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "use_amt",
+     "ko": "이용금액",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "1-23",
+   "category": "경제",
+   "title": "외식업 포스 고객 이용 현황(500m격자)",
+   "description": "- 500m격자단위 POS 음식업종별 월별 성별, 연령대별, 요일별, 시간대별 이용건수를 제공합니다. - 기간: 2018년 11월 ~ 현재까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(나이스지니데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "grid_500",
+     "ko": "500m 격자코드",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "biz_mid_cd",
+     "ko": "중분류업종코드",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_mid_nm",
+     "ko": "중분류업종명",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_small_cd",
+     "ko": "소분류업종코드",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "biz_small_nm",
+     "ko": "소분류업종명",
+     "type": "STRING",
+     "note": "(참고표1) 업종코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "week",
+     "ko": "요일",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "time",
+     "ko": "시간대",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "user_cnt",
+     "ko": "이용자수",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "use_cnt",
+     "ko": "이용건수",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "use_amt",
+     "ko": "이용금액",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "1-24",
+   "category": "경제",
+   "title": "외식업 포스 메뉴 이용 현황(읍면동)",
+   "description": "- 읍면동별 POS 음식메뉴별 월별 점포당판매액, 점포당판매건수, 판매단가를 제공합니다. - 기간: 2018년 11월 ~ 현재까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(나이스지니데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "city_cd",
+     "ko": "시군구코드",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "city_nm",
+     "ko": "시군구명",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "bjd_cd",
+     "ko": "법정동코드",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "bjd_nm",
+     "ko": "법정동명",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_large_cd",
+     "ko": "대분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_large_nm",
+     "ko": "대분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_mid_cd",
+     "ko": "중분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_mid_nm",
+     "ko": "중분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_small_cd",
+     "ko": "소분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_small_nm",
+     "ko": "소분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_sub_cd",
+     "ko": "세분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_sub_nm",
+     "ko": "세분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "store_sale_amt",
+     "ko": "점포당매출액",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "store_sale_cnt",
+     "ko": "점포당판매건수",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "unit_price",
+     "ko": "판매단가",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "1-25",
+   "category": "경제",
+   "title": "외식업 포스 메뉴 이용 현황(500m격자)",
+   "description": "- 500m 격자단위 POS 음식메뉴별 월별 점포당판매액, 점포당판매건수, 판매단가를 제공합니다. - 기간: 2018년 11월 ~ 현재까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(나이스지니데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "grid_500",
+     "ko": "500m 격자코드",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_large_cd",
+     "ko": "대분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_large_nm",
+     "ko": "대분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_mid_cd",
+     "ko": "중분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_mid_nm",
+     "ko": "중분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_small_cd",
+     "ko": "소분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_small_nm",
+     "ko": "소분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_sub_cd",
+     "ko": "세분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_sub_nm",
+     "ko": "세분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "store_sale_amt",
+     "ko": "점포당매출액",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "store_sale_cnt",
+     "ko": "점포당판매건수",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "unit_price",
+     "ko": "판매단가",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "1-26",
+   "category": "경제",
+   "title": "외식업 포스 메뉴 매출(대분류)",
+   "description": "- 제주도전지역 POS 음식 대분류 메뉴별 월별 총매출액, 표본수, 총이용건수, 판매단가를 제공합니다. - 기간: 2018년 11월 ~ 현재까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(나이스지니데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_large_cd",
+     "ko": "대분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_large_nm",
+     "ko": "대분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_large_sale_amt",
+     "ko": "대분류 메뉴판매 총매출액",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_large_store_cnt",
+     "ko": "대분류 메뉴판매 표본수",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_large_use_cnt",
+     "ko": "대분류 메뉴판매 총이용건수",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_large_unit_price",
+     "ko": "대분류 판매단가",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "1-27",
+   "category": "경제",
+   "title": "외식업 포스 메뉴 매출(중분류)",
+   "description": "- 제주도전지역 POS 음식 중분류 메뉴별 월별 총매출액, 표본수, 총이용건수, 판매단가를 제공합니다. - 기간: 2018년 11월 ~ 현재까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(나이스지니데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_large_cd",
+     "ko": "대분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_large_nm",
+     "ko": "대분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_mid_cd",
+     "ko": "중분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_mid_nm",
+     "ko": "중분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_mid_sale_amt",
+     "ko": "중분류 메뉴판매 총매출액",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_mid_store_cnt",
+     "ko": "중분류 메뉴판매 표본수",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_mid_use_cnt",
+     "ko": "중분류 메뉴판매 총이용건수",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_mid_unit_price",
+     "ko": "중분류 판매단가",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "1-28",
+   "category": "경제",
+   "title": "외식업 포스 메뉴 매출(소분류)",
+   "description": "- 제주도전지역 POS 음식 소분류 메뉴별 월별 총매출액, 표본수, 총이용건수, 판매단가를 제공합니다. - 기간: 2018년 11월 ~ 현재까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(나이스지니데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_large_cd",
+     "ko": "대분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_large_nm",
+     "ko": "대분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_mid_cd",
+     "ko": "중분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_mid_nm",
+     "ko": "중분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_small_cd",
+     "ko": "소분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_small_nm",
+     "ko": "소분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_small_sale_amt",
+     "ko": "소분류 메뉴판매 총매출액",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_small_store_cnt",
+     "ko": "소분류 메뉴판매 표본수",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_small_use_cnt",
+     "ko": "소분류 메뉴판매 총이용건수",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_small_unit_price",
+     "ko": "소분류 판매단가",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "1-29",
+   "category": "경제",
+   "title": "외식업 포스 메뉴 매출(세분류)",
+   "description": "- 제주도전지역 POS 음식 세분류 메뉴별 월별 총매출액, 표본수, 총이용건수, 판매단가를 제공합니다. - 기간: 2018년 11월 ~ 현재까지 월 기준 누적 업데이트 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(나이스지니데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_large_cd",
+     "ko": "대분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_large_nm",
+     "ko": "대분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_mid_cd",
+     "ko": "중분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_mid_nm",
+     "ko": "중분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_small_cd",
+     "ko": "소분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_small_nm",
+     "ko": "소분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_sub_cd",
+     "ko": "세분류메뉴코드",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_sub_nm",
+     "ko": "세분류메뉴명",
+     "type": "STRING",
+     "note": "(참고표2) 메뉴코드표 시트 참고",
+     "unit": ""
+    },
+    {
+     "en": "menu_sub_sale_amt",
+     "ko": "세분류 메뉴판매 총매출액",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_sub_store_cnt",
+     "ko": "세분류 메뉴판매 표본수",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_sub_use_cnt",
+     "ko": "세분류 메뉴판매 총이용건수",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "menu_sub_unit_price",
+     "ko": "세분류 판매단가",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "1-30",
+   "category": "경제",
+   "title": "온라인 카드 이용 현황(제주도민)",
+   "description": "- 제주특별자치도의 온라인 카드 이용 현황(제주도민)을 제공합니다. - 본 데이터는 2020년 1월부터 월별 기준으로 누적 업데이트 됩니다. - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "이용일자(YYYYMM)",
+     "unit": ""
+    },
+    {
+     "en": "city",
+     "ko": "시군구",
+     "type": "STRING",
+     "note": "제주 소재 기업 이용자 거주 시도",
+     "unit": ""
+    },
+    {
+     "en": "area_type",
+     "ko": "도심구분",
+     "type": "STRING",
+     "note": "도심, 읍면",
+     "unit": ""
+    },
+    {
+     "en": "goods_large_type",
+     "ko": "상품 대분류",
+     "type": "STRING",
+     "note": "온라인 결제 구매품목 정보 기반 BC카드 대분류 기준",
+     "unit": ""
+    },
+    {
+     "en": "goods_medium_type",
+     "ko": "상품 중분류",
+     "type": "STRING",
+     "note": "온라인 결제 구매품목 정보 기반 BC카드 중분류 기준",
+     "unit": ""
+    },
+    {
+     "en": "goods_small_type",
+     "ko": "상품 소분류",
+     "type": "STRING",
+     "note": "온라인 결제 구매품목 정보 기반 BC카드 소분류 기준",
+     "unit": ""
+    },
+    {
+     "en": "goods_code",
+     "ko": "상품코드",
+     "type": "STRING",
+     "note": "온라인 결제 구매품목 정보 기반 BC카드 소분류 기준 코드",
+     "unit": ""
+    },
+    {
+     "en": "goods_attribute",
+     "ko": "상품속성",
+     "type": "STRING",
+     "note": "소비 상품구매 속성",
+     "unit": ""
+    },
+    {
+     "en": "day_of_week",
+     "ko": "요일",
+     "type": "STRING",
+     "note": "월, 화, 수, 목, 금, 토, 일",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "20, 30, 40, 50, 60, 70 이상으로 분류 0~19세는 '10'으로 표기 알수없음 : 'NA'로 표기",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남, 여, 알수없음 : 'NA'로 표기",
+     "unit": ""
+    },
+    {
+     "en": "job",
+     "ko": "직업",
+     "type": "STRING",
+     "note": "직업분류 알수없음: 'NA'로 표기",
+     "unit": ""
+    },
+    {
+     "en": "family_type",
+     "ko": "가구생애주기",
+     "type": "STRING",
+     "note": "속해있는 가구특성에 따른 분류",
+     "unit": ""
+    },
+    {
+     "en": "user_count",
+     "ko": "이용자수",
+     "type": "INT",
+     "note": "이용자수",
+     "unit": ""
+    },
+    {
+     "en": "usage_count",
+     "ko": "이용건수",
+     "type": "INT",
+     "note": "이용건수",
+     "unit": ""
+    },
+    {
+     "en": "usage_amount",
+     "ko": "이용금액",
+     "type": "BIGINT",
+     "note": "이용금액",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "1-31",
+   "category": "경제",
+   "title": "온라인 카드 이용 현황(제주기업)",
+   "description": "- 제주특별자치도의 온라인 카드 이용 현황(제주기업)을 제공합니다. - 본 데이터는 2020년 1월부터 월별 기준으로 누적 업데이트 됩니다. - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(비씨카드)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "base_year_month",
+     "ko": "년월",
+     "type": "STRING",
+     "note": "이용일자(YYYYMM)",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "이용자구분",
+     "type": "STRING",
+     "note": "내국인, 제주도민, 일본, 중국, 동남아, 기타외국, 법인",
+     "unit": ""
+    },
+    {
+     "en": "city",
+     "ko": "시군구",
+     "type": "STRING",
+     "note": "제주 소재 기업 이용자 거주 시도",
+     "unit": ""
+    },
+    {
+     "en": "goods_large_type",
+     "ko": "상품 대분류",
+     "type": "STRING",
+     "note": "온라인 결제 구매품목 정보 기반 BC카드 대분류 기준",
+     "unit": ""
+    },
+    {
+     "en": "goods_medium_type",
+     "ko": "상품 중분류",
+     "type": "STRING",
+     "note": "온라인 결제 구매품목 정보 기반 BC카드 중분류 기준",
+     "unit": ""
+    },
+    {
+     "en": "goods_small_type",
+     "ko": "상품 소분류",
+     "type": "STRING",
+     "note": "온라인 결제 구매품목 정보 기반 BC카드 소분류 기준",
+     "unit": ""
+    },
+    {
+     "en": "goods_code",
+     "ko": "상품코드",
+     "type": "STRING",
+     "note": "온라인 결제 구매품목 정보 기반 BC카드 소분류 기준 코드",
+     "unit": ""
+    },
+    {
+     "en": "goods_attribute",
+     "ko": "상품속성",
+     "type": "STRING",
+     "note": "소비 상품구매 속성",
+     "unit": ""
+    },
+    {
+     "en": "day_of_week",
+     "ko": "요일",
+     "type": "STRING",
+     "note": "월, 화, 수, 목, 금, 토, 일",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "20, 30, 40, 50, 60, 70 이상으로 분류 0~19세는 '10'으로 표기 알수없음 : 'NA'로 표기",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남, 여, 알수없음 : 'NA'로 표기",
+     "unit": ""
+    },
+    {
+     "en": "job",
+     "ko": "직업",
+     "type": "STRING",
+     "note": "직업분류 알수없음: 'NA'로 표기",
+     "unit": ""
+    },
+    {
+     "en": "family_type",
+     "ko": "가구생애주기",
+     "type": "STRING",
+     "note": "속해있는 가구특성에 따른 분류",
+     "unit": ""
+    },
+    {
+     "en": "user_count",
+     "ko": "이용자수",
+     "type": "INT",
+     "note": "이용자수",
+     "unit": ""
+    },
+    {
+     "en": "usage_count",
+     "ko": "이용건수",
+     "type": "INT",
+     "note": "이용건수",
+     "unit": ""
+    },
+    {
+     "en": "usage_amount",
+     "ko": "이용금액",
+     "type": "BIGINT",
+     "note": "이용금액",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "1-32",
+   "category": "경제",
+   "title": "탐나는전 이용 현황",
+   "description": "- 제주특별자치도의 탐나는전 이용 현황을 제공합니다. - 본 데이터는 2023년 1월 4일부터 월별 기준으로 비정기적으로 누적 업데이트 됩니다. - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(탐나는전)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "base_ymd",
+     "ko": "승인일자",
+     "type": "STRING",
+     "note": "이용일자(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "zip_code",
+     "ko": "우편번호",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "card_cd",
+     "ko": "매입사 코드",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "card_nm",
+     "ko": "매입사명",
+     "type": "STRING",
+     "note": "BC카드, 국민카드, 먹깨비, 삼성카드, 직승인, 코나카드",
+     "unit": ""
+    },
+    {
+     "en": "biz_cd",
+     "ko": "업종 코드",
+     "type": "STRING",
+     "note": "r",
+     "unit": ""
+    },
+    {
+     "en": "biz_nm",
+     "ko": "업종명",
+     "type": "STRING",
+     "note": "가례, 가발전문점, 간이음식점, 관광여행, 귀금속점",
+     "unit": ""
+    },
+    {
+     "en": "induty",
+     "ko": "표준업종변환",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "amount",
+     "ko": "금액",
+     "type": "BIGINT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "cnt",
+     "ko": "건수",
+     "type": "INT",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "emd",
+     "ko": "읍면동",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    },
+    {
+     "en": "mrkt_nm",
+     "ko": "전통시장",
+     "type": "STRING",
+     "note": "",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "2-01",
+   "category": "기업",
+   "title": "거래처 정보_구매",
+   "description": "- 한국기업데이터의 구매 거래처 정보 현황 자료를 제공합니다. - 기간: 2019년 12월 31일 기준 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(한국기업데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "base_date",
+     "ko": "데이터 기준일",
+     "type": "STRING",
+     "note": "데이터 기준일자(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "kedcd",
+     "ko": "한국기업데이터코드",
+     "type": "STRING",
+     "note": "한국 기업 데이터 코드",
+     "unit": ""
+    },
+    {
+     "en": "biz_num",
+     "ko": "사업자번호",
+     "type": "STRING",
+     "note": "기업 사업자 번호",
+     "unit": ""
+    },
+    {
+     "en": "ent_nm",
+     "ko": "기업명",
+     "type": "STRING",
+     "note": "기업명",
+     "unit": ""
+    },
+    {
+     "en": "trans_biz_num",
+     "ko": "거래처사업자번호",
+     "type": "STRING",
+     "note": "거래처 사업자 번호",
+     "unit": ""
+    },
+    {
+     "en": "sale_buy_code",
+     "ko": "구매처판매처구분",
+     "type": "STRING",
+     "note": "구매, 판매",
+     "unit": ""
+    },
+    {
+     "en": "trans_nm",
+     "ko": "거래처명",
+     "type": "STRING",
+     "note": "거래처 명",
+     "unit": ""
+    },
+    {
+     "en": "nationality",
+     "ko": "거래처주소_국가",
+     "type": "STRING",
+     "note": "거래처 주소 국가",
+     "unit": ""
+    },
+    {
+     "en": "sido",
+     "ko": "시도",
+     "type": "STRING",
+     "note": "강원, 경기, 경남, 경북, 광주, 대구, 대전 등",
+     "unit": ""
+    },
+    {
+     "en": "gungu",
+     "ko": "군구",
+     "type": "STRING",
+     "note": "가평군, 강남구, 강동구, 강릉시, 강북구, 강서구 등",
+     "unit": ""
+    },
+    {
+     "en": "emd",
+     "ko": "읍면동",
+     "type": "STRING",
+     "note": "가경동, 가곡동, 가남읍, 가능동, 가덕면, 가락동, 가락본동 등",
+     "unit": ""
+    },
+    {
+     "en": "trans_supplyprice_tot",
+     "ko": "거래처 부가세 금액",
+     "type": "BIGINT",
+     "note": "거래처 부가세 금액",
+     "unit": ""
+    },
+    {
+     "en": "trans_rate",
+     "ko": "거래비중",
+     "type": "DECIMAL(10,3)",
+     "note": "거래 비중",
+     "unit": ""
+    },
+    {
+     "en": "report_year",
+     "ko": "사업자 신고 연도",
+     "type": "STRING",
+     "note": "2015, 2016, 2017, 2018, 2019",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "2-02",
+   "category": "기업",
+   "title": "거래처 정보_판매",
+   "description": "- 한국기업데이터의 판매 거래처 정보 현황 자료를 제공합니다. - 기간: 2019년 12월 31일 기준 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(한국기업데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "base_date",
+     "ko": "데이터 기준일",
+     "type": "STRING",
+     "note": "데이터 기준일자(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "kedcd",
+     "ko": "한국기업데이터 코드",
+     "type": "STRING",
+     "note": "한국 기업 데이터 코드",
+     "unit": ""
+    },
+    {
+     "en": "biz_num",
+     "ko": "사업자번호",
+     "type": "STRING",
+     "note": "기업 사업자 번호",
+     "unit": ""
+    },
+    {
+     "en": "ent_nm",
+     "ko": "기업명",
+     "type": "STRING",
+     "note": "기업명",
+     "unit": ""
+    },
+    {
+     "en": "trans_biz_num",
+     "ko": "거래처사업자번호",
+     "type": "STRING",
+     "note": "거래처 사업자 번호",
+     "unit": ""
+    },
+    {
+     "en": "sale_buy_code",
+     "ko": "구매처판매처구분",
+     "type": "STRING",
+     "note": "구매, 판매",
+     "unit": ""
+    },
+    {
+     "en": "trans_nm",
+     "ko": "거래처명",
+     "type": "STRING",
+     "note": "거래처 명",
+     "unit": ""
+    },
+    {
+     "en": "nationality",
+     "ko": "거래처주소_국가",
+     "type": "STRING",
+     "note": "거래처 주소 국가",
+     "unit": ""
+    },
+    {
+     "en": "sido",
+     "ko": "시도",
+     "type": "STRING",
+     "note": "강원, 경기, 경남, 경북, 광주, 대구, 대전 등",
+     "unit": ""
+    },
+    {
+     "en": "gungu",
+     "ko": "군구",
+     "type": "STRING",
+     "note": "가평군, 강남구, 강동구, 강릉시, 강북구, 강서구 등",
+     "unit": ""
+    },
+    {
+     "en": "emd",
+     "ko": "읍면동",
+     "type": "STRING",
+     "note": "가경동, 가곡동, 가남읍, 가능동, 가덕면, 가락동, 가락본동 등",
+     "unit": ""
+    },
+    {
+     "en": "trans_supplyprice_tot",
+     "ko": "거래처 부가세 금액",
+     "type": "BIGINT",
+     "note": "거래처 부가세 금액",
+     "unit": ""
+    },
+    {
+     "en": "trans_rate",
+     "ko": "거래비중",
+     "type": "DECIMAL(10,3)",
+     "note": "거래 비중",
+     "unit": ""
+    },
+    {
+     "en": "report_year",
+     "ko": "기준년도",
+     "type": "STRING",
+     "note": "2015, 2016, 2017, 2018, 2019",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "2-03",
+   "category": "기업",
+   "title": "기업정보",
+   "description": "- 한국기업데이터의 기업 정보 현황 자료를 제공합니다. - 기간: 2020년 7월 31일 기준 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(한국기업데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "base_date",
+     "ko": "데이터 기준일",
+     "type": "STRING",
+     "note": "데이터 기준일자(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "ked_code",
+     "ko": "한국기업데이터 코드",
+     "type": "STRING",
+     "note": "한국 기업 데이터 코드",
+     "unit": ""
+    },
+    {
+     "en": "ent_nm",
+     "ko": "기업명",
+     "type": "STRING",
+     "note": "기업명",
+     "unit": ""
+    },
+    {
+     "en": "biz_num",
+     "ko": "사업자번호",
+     "type": "STRING",
+     "note": "기업 사업자 번호",
+     "unit": ""
+    },
+    {
+     "en": "corporation_num",
+     "ko": "법인번호",
+     "type": "STRING",
+     "note": "기업 법인 번호",
+     "unit": ""
+    },
+    {
+     "en": "establishment_date",
+     "ko": "설립일자",
+     "type": "STRING",
+     "note": "기업 설립일자(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "establishment_form",
+     "ko": "설립형태",
+     "type": "STRING",
+     "note": "신규설립(개업), 법인전환, 신설합병, 분할신설, 사업승계(상속), 기타",
+     "unit": ""
+    },
+    {
+     "en": "ent_form",
+     "ko": "기업형태",
+     "type": "STRING",
+     "note": "주식회사, 합명회사, 합자회사, 유한회사, 비영리재단법인 등",
+     "unit": ""
+    },
+    {
+     "en": "ent_size",
+     "ko": "기업규모",
+     "type": "STRING",
+     "note": "대기업, 중기업, 소기업, 한시성중소기업, 중견기업, 소상공인 등",
+     "unit": ""
+    },
+    {
+     "en": "venture_ent",
+     "ko": "벤처기업유무",
+     "type": "STRING",
+     "note": "N, Y",
+     "unit": ""
+    },
+    {
+     "en": "female_ent",
+     "ko": "여성기업여부",
+     "type": "STRING",
+     "note": "N, Y",
+     "unit": ""
+    },
+    {
+     "en": "ksic10_biz_cd",
+     "ko": "업종코드_10차",
+     "type": "STRING",
+     "note": "기업 업종코드 10차",
+     "unit": ""
+    },
+    {
+     "en": "ksic10_biz_nm",
+     "ko": "업종명_10차",
+     "type": "STRING",
+     "note": "기업 업종명 10차",
+     "unit": ""
+    },
+    {
+     "en": "address_emd",
+     "ko": "주소_읍면동",
+     "type": "STRING",
+     "note": "강정동, 건입동, 구좌읍, 남원읍, 내도동, 노형동 등",
+     "unit": ""
+    },
+    {
+     "en": "latitude",
+     "ko": "위도",
+     "type": "STRING",
+     "note": "위도",
+     "unit": ""
+    },
+    {
+     "en": "longitude",
+     "ko": "경도",
+     "type": "STRING",
+     "note": "경도",
+     "unit": ""
+    },
+    {
+     "en": "main_products",
+     "ko": "주요생산품",
+     "type": "STRING",
+     "note": "기업 주요 생산품",
+     "unit": ""
+    },
+    {
+     "en": "closed_biz_class",
+     "ko": "휴폐업구분",
+     "type": "STRING",
+     "note": "N, Y",
+     "unit": ""
+    },
+    {
+     "en": "move_in",
+     "ko": "전입여부",
+     "type": "STRING",
+     "note": "Y",
+     "unit": ""
+    },
+    {
+     "en": "move_in_date",
+     "ko": "전입일자",
+     "type": "STRING",
+     "note": "전입일자(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "move_out",
+     "ko": "전출여부",
+     "type": "STRING",
+     "note": "Y",
+     "unit": ""
+    },
+    {
+     "en": "move_out_date",
+     "ko": "전출일자",
+     "type": "STRING",
+     "note": "전출일자(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "move_out_sido",
+     "ko": "전출지_시도",
+     "type": "STRING",
+     "note": "강원, 경북, 대구, 서울, 울산, 인천, 전남, 제주, 충북 등",
+     "unit": ""
+    },
+    {
+     "en": "move_out_gungu",
+     "ko": "전출지_군구",
+     "type": "STRING",
+     "note": "강남구, 강화군, 경주시, 남구, 서귀포시, 수성구, 순천시 등",
+     "unit": ""
+    },
+    {
+     "en": "move_out_emd",
+     "ko": "전출지_읍면동",
+     "type": "STRING",
+     "note": "건입동, 고산2동, 구좌읍, 남원읍, 남이면, 노형동, 대륜동 등",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "2-04",
+   "category": "기업",
+   "title": "신용정보",
+   "description": "- 한국기업데이터의 기업 신용 정보 자료를 제공합니다. - 기간: 2020년 10월 7일 기준 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(한국기업데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "base_date",
+     "ko": "데이터 기준일",
+     "type": "STRING",
+     "note": "데이터 기준일자(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "kedcd",
+     "ko": "한국기업데이터 코드",
+     "type": "STRING",
+     "note": "한국 기업 데이터 코드",
+     "unit": ""
+    },
+    {
+     "en": "biz_num",
+     "ko": "사업자번호",
+     "type": "STRING",
+     "note": "기업 사업자 번호",
+     "unit": ""
+    },
+    {
+     "en": "registration_cnt",
+     "ko": "채무불이행등록건수",
+     "type": "INT",
+     "note": "채무 불이행 등록 건수",
+     "unit": ""
+    },
+    {
+     "en": "registration_amt",
+     "ko": "채무불이행등록금액(천원)",
+     "type": "BIGINT",
+     "note": "채무 불이행 등록 금액(천원)",
+     "unit": "천원"
+    },
+    {
+     "en": "overdue_amt",
+     "ko": "채무불이행연체금액(천원)",
+     "type": "BIGINT",
+     "note": "채무 불이행 연체 금액(천원)",
+     "unit": "천원"
+    },
+    {
+     "en": "credit_grade",
+     "ko": "신용등급",
+     "type": "STRING",
+     "note": "A, A+, A-, B, B+, B-, BB, BB+, BB- 등",
+     "unit": ""
+    },
+    {
+     "en": "evaluation_date",
+     "ko": "평가일",
+     "type": "STRING",
+     "note": "평가일자(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "account_date",
+     "ko": "결산기준일",
+     "type": "STRING",
+     "note": "결산 기준일자(YYYYMMDD)",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "2-05",
+   "category": "기업",
+   "title": "재무정보_결산",
+   "description": "- 한국기업데이터의 기업 결산 재무 정보 자료를 제공합니다. - 기간: 2019년 12월 31일 기준 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(한국기업데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "base_date",
+     "ko": "데이터 기준일",
+     "type": "STRING",
+     "note": "데이터 기준일자(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "kedcd",
+     "ko": "한국기업데이터 코드",
+     "type": "STRING",
+     "note": "한국 기업 데이터 코드",
+     "unit": ""
+    },
+    {
+     "en": "account_date",
+     "ko": "회계기준년월일",
+     "type": "STRING",
+     "note": "회계 기준년월일(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "account_year",
+     "ko": "회계기준년",
+     "type": "STRING",
+     "note": "2015, 2016, 2017, 2018, 2019",
+     "unit": ""
+    },
+    {
+     "en": "assets_tot",
+     "ko": "총자산(천원)",
+     "type": "BIGINT",
+     "note": "총 자산(천원)",
+     "unit": "천원"
+    },
+    {
+     "en": "debt_tot",
+     "ko": "총부채(천원)",
+     "type": "BIGINT",
+     "note": "총 부채(천원)",
+     "unit": "천원"
+    },
+    {
+     "en": "capital_tot",
+     "ko": "총자본(천원)",
+     "type": "BIGINT",
+     "note": "총 자본(천원)",
+     "unit": "천원"
+    },
+    {
+     "en": "equity_caputal",
+     "ko": "자기자본(천원)",
+     "type": "BIGINT",
+     "note": "자기 자본(천원)",
+     "unit": "천원"
+    },
+    {
+     "en": "current_rate",
+     "ko": "유동비율",
+     "type": "DECIMAL(10,5)",
+     "note": "유동 비율",
+     "unit": ""
+    },
+    {
+     "en": "debt_rate",
+     "ko": "부채비율",
+     "type": "DECIMAL(10,5)",
+     "note": "부채 비율",
+     "unit": ""
+    },
+    {
+     "en": "sale_amt",
+     "ko": "매출액(천원)",
+     "type": "BIGINT",
+     "note": "매출액(천원)",
+     "unit": "천원"
+    },
+    {
+     "en": "operate_profit",
+     "ko": "영업이익(천원)",
+     "type": "BIGINT",
+     "note": "영업 이익(천원)",
+     "unit": "천원"
+    },
+    {
+     "en": "net_income",
+     "ko": "당기순이익(천원)",
+     "type": "BIGINT",
+     "note": "당기 순이익(천원)",
+     "unit": "천원"
+    }
+   ]
+  },
+  {
+   "id": "2-06",
+   "category": "기업",
+   "title": "재무정보_분기",
+   "description": "- 한국기업데이터의 기업 분기별 재무 정보 자료를 제공합니다. - 기간: 2019년 12월 31일 기준 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(한국기업데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "base_date",
+     "ko": "데이터 기준일",
+     "type": "STRING",
+     "note": "데이터 기준일자(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "finance_date",
+     "ko": "재무기준년월일",
+     "type": "STRING",
+     "note": "재무 기준년월일(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "finance_year",
+     "ko": "재무기준년",
+     "type": "STRING",
+     "note": "2015, 2016, 2017, 2018, 2019",
+     "unit": ""
+    },
+    {
+     "en": "quarter",
+     "ko": "재무분기",
+     "type": "STRING",
+     "note": "1, 2, 3",
+     "unit": ""
+    },
+    {
+     "en": "kedcd",
+     "ko": "한국기업데이터 코드",
+     "type": "STRING",
+     "note": "한국 기업 데이터 코드",
+     "unit": ""
+    },
+    {
+     "en": "ent_nm",
+     "ko": "기업명",
+     "type": "STRING",
+     "note": "기업명",
+     "unit": ""
+    },
+    {
+     "en": "biz_num",
+     "ko": "사업자번호",
+     "type": "STRING",
+     "note": "기업 사업자 번호",
+     "unit": ""
+    },
+    {
+     "en": "corporation_num",
+     "ko": "법인번호",
+     "type": "STRING",
+     "note": "기업 법인 번호",
+     "unit": ""
+    },
+    {
+     "en": "assets_tot",
+     "ko": "총자산(천원)",
+     "type": "BIGINT",
+     "note": "총 자산(천원)",
+     "unit": "천원"
+    },
+    {
+     "en": "debt_tot",
+     "ko": "총부채(천원)",
+     "type": "BIGINT",
+     "note": "총 부채(천원)",
+     "unit": "천원"
+    },
+    {
+     "en": "capital_tot",
+     "ko": "총자본(천원)",
+     "type": "BIGINT",
+     "note": "총 자본(천원)",
+     "unit": "천원"
+    }
+   ]
+  },
+  {
+   "id": "2-07",
+   "category": "기업",
+   "title": "재무정보_직원수",
+   "description": "- 한국기업데이터의 기업 직원 수 현황 자료를 제공합니다. - 기간: 2020년 7월 31일 기준 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(한국기업데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "base_date",
+     "ko": "데이터 기준일",
+     "type": "STRING",
+     "note": "데이터 기준일자(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "kedcd",
+     "ko": "한국기업데이터 코드",
+     "type": "STRING",
+     "note": "한국 기업 데이터 코드",
+     "unit": ""
+    },
+    {
+     "en": "penson_date",
+     "ko": "국민연금_기준일자",
+     "type": "STRING",
+     "note": "국민연금 기준 일자(YYYYMM)",
+     "unit": ""
+    },
+    {
+     "en": "penson_join_cnt",
+     "ko": "국민연금_가입자",
+     "type": "INT",
+     "note": "국민연금 가입자 수",
+     "unit": ""
+    },
+    {
+     "en": "monthly_employees",
+     "ko": "국민연금_입사자",
+     "type": "INT",
+     "note": "국민연금 입사자 수",
+     "unit": ""
+    },
+    {
+     "en": "monthly_retirement",
+     "ko": "국민연금_퇴사자",
+     "type": "INT",
+     "note": "국민연금 퇴사자 수",
+     "unit": ""
+    },
+    {
+     "en": "employees_date",
+     "ko": "종사자수_기준일자",
+     "type": "STRING",
+     "note": "종사자 수 기준 일자(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "employees_cnt",
+     "ko": "종사자수",
+     "type": "INT",
+     "note": "종사자 수",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "2-08",
+   "category": "기업",
+   "title": "휴폐업",
+   "description": "- 한국기업데이터의 기업 휴폐업 정보를 제공합니다. - 기간: 2021년 5월 07일 기준 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(한국기업데이터)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "base_date",
+     "ko": "데이터 기준일",
+     "type": "STRING",
+     "note": "데이터 기준일자(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "kedcd",
+     "ko": "한국기업데이터 코드",
+     "type": "STRING",
+     "note": "한국 기업 데이터 코드",
+     "unit": ""
+    },
+    {
+     "en": "ent_nm",
+     "ko": "기업명",
+     "type": "STRING",
+     "note": "기업명",
+     "unit": ""
+    },
+    {
+     "en": "biz_num",
+     "ko": "사업자번호",
+     "type": "STRING",
+     "note": "기업 사업자 번호",
+     "unit": ""
+    },
+    {
+     "en": "establish_biz_date",
+     "ko": "설립일",
+     "type": "STRING",
+     "note": "설립일자(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "closed_biz",
+     "ko": "휴페업여부",
+     "type": "STRING",
+     "note": "부, 여",
+     "unit": ""
+    },
+    {
+     "en": "closed_biz_date",
+     "ko": "휴폐업일자",
+     "type": "STRING",
+     "note": "휴폐업일자(YYYYMMDD)",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "3-01",
+   "category": "교통",
+   "title": "버스 노선 정보",
+   "description": "- 제주특별자치도 버스 노선 정보를 제공합니다. - 본 데이터는 일일 기준으로 누적 업데이트되어 변경이력을 확인할 수 있습니다.",
+   "export": "가능",
+   "provider": "제주특별자치도(티머니)",
+   "columns": [
+    {
+     "en": "serial_number",
+     "ko": "일련번호",
+     "type": "STRING",
+     "note": "base_date 기준 일련번호 (7자리)",
+     "unit": ""
+    },
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "수집일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "bus_route_id",
+     "ko": "버스 노선 아이디",
+     "type": "STRING",
+     "note": "버스 노선 아이디 (8자리)",
+     "unit": ""
+    },
+    {
+     "en": "bus_route_number",
+     "ko": "버스 노선 번호",
+     "type": "STRING",
+     "note": "버스 노선 번호",
+     "unit": ""
+    },
+    {
+     "en": "bus_route_name",
+     "ko": "버스 노선명",
+     "type": "STRING",
+     "note": "버스 노선 한글명",
+     "unit": ""
+    },
+    {
+     "en": "start_date",
+     "ko": "시작일",
+     "type": "STRING",
+     "note": "버스 노선 운행 시작일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "bus_station_count",
+     "ko": "버스 정류소 수",
+     "type": "INT",
+     "note": "버스 노선에 속하는 정류소 수",
+     "unit": ""
+    },
+    {
+     "en": "bus_route_length",
+     "ko": "버스 노선거리",
+     "type": "INT",
+     "note": "운행 거리 기준 (m)",
+     "unit": ""
+    },
+    {
+     "en": "bus_transferability",
+     "ko": "환승가능여부",
+     "type": "STRING",
+     "note": "Y 환승가능, N 환승불가능",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "3-02",
+   "category": "교통",
+   "title": "버스 노선별 이용 현황",
+   "description": "- 제주특별자치도 버스 노선별 이용 현황을 시간단위로 제공합니다. - (주)티머니 수집 데이터로 티머니카드 태그 기반의 이용 현황입니다. - 본 데이터는 일일 기준으로 누적 업데이트 됩니다.",
+   "export": "가능",
+   "provider": "제주특별자치도(티머니)",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "수집일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "day_of_week",
+     "ko": "요일",
+     "type": "STRING",
+     "note": "월~일요일",
+     "unit": ""
+    },
+    {
+     "en": "base_hour",
+     "ko": "시간대",
+     "type": "STRING",
+     "note": "00 ~ 23",
+     "unit": ""
+    },
+    {
+     "en": "bus_route_id",
+     "ko": "버스 노선 아이디",
+     "type": "STRING",
+     "note": "버스 노선 아이디 (8자리)",
+     "unit": ""
+    },
+    {
+     "en": "bus_route_name",
+     "ko": "버스 노선명",
+     "type": "STRING",
+     "note": "버스 노선 한글명",
+     "unit": ""
+    },
+    {
+     "en": "get_on_off_type",
+     "ko": "승하차유형",
+     "type": "STRING",
+     "note": "승차, 환승",
+     "unit": ""
+    },
+    {
+     "en": "user_category",
+     "ko": "이용자구분",
+     "type": "STRING",
+     "note": "어린이, 청소년, 일반, 경로, 장애 일반/동반, 유공 일반/동반",
+     "unit": ""
+    },
+    {
+     "en": "pay_type",
+     "ko": "결제유형",
+     "type": "STRING",
+     "note": "카드",
+     "unit": ""
+    },
+    {
+     "en": "user_count",
+     "ko": "이용자수",
+     "type": "INT",
+     "note": "버스 카드 이용자 수 (명)",
+     "unit": "명"
+    }
+   ]
+  },
+  {
+   "id": "3-03",
+   "category": "교통",
+   "title": "버스 정류소 정보",
+   "description": "- 제주특별자치도 버스 정류소 정보를 제공합니다. - 본 데이터는 일일 기준으로 누적 업데이트되어 변경이력을 확인할 수 있습니다.",
+   "export": "가능",
+   "provider": "제주특별자치도(티머니)",
+   "columns": [
+    {
+     "en": "serial_number",
+     "ko": "일련번호",
+     "type": "STRING",
+     "note": "base_date 기준 일련번호 (7자리)",
+     "unit": ""
+    },
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "수집일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "bus_station_id",
+     "ko": "정류소 아이디",
+     "type": "STRING",
+     "note": "버스 정류소 아이디 (7자리)",
+     "unit": ""
+    },
+    {
+     "en": "bus_station_name",
+     "ko": "정류소명",
+     "type": "STRING",
+     "note": "버스 정류소 한글명",
+     "unit": ""
+    },
+    {
+     "en": "bus_city_type",
+     "ko": "시내, 시외 구분",
+     "type": "STRING",
+     "note": "시내, 시외",
+     "unit": ""
+    },
+    {
+     "en": "longitude",
+     "ko": "경도",
+     "type": "STRING",
+     "note": "버스 정류소 경도",
+     "unit": ""
+    },
+    {
+     "en": "latitude",
+     "ko": "위도",
+     "type": "STRING",
+     "note": "버스 정류소 위도",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "3-04",
+   "category": "교통",
+   "title": "버스 정류소별 이용 현황",
+   "description": "- 제주특별자치도 버스 정류소 정보를 제공합니다. - (주)티머니 수집 데이터로 티머니카드 태그 기반의 이용 현황입니다. - 본 데이터는 일일 기준으로 누적 업데이트되어 변경이력을 확인할 수 있습니다.",
+   "export": "가능",
+   "provider": "제주특별자치도(티머니)",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "수집일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "day_of_week",
+     "ko": "요일",
+     "type": "STRING",
+     "note": "월~일요일",
+     "unit": ""
+    },
+    {
+     "en": "base_hour",
+     "ko": "시간대",
+     "type": "STRING",
+     "note": "00~23시",
+     "unit": ""
+    },
+    {
+     "en": "bus_station_id",
+     "ko": "정류소 아이디",
+     "type": "STRING",
+     "note": "버스 정류소 아이디 (7자리)",
+     "unit": ""
+    },
+    {
+     "en": "bus_station_name",
+     "ko": "정류소명",
+     "type": "STRING",
+     "note": "버스 정류소 한글명",
+     "unit": ""
+    },
+    {
+     "en": "get_on_off_type",
+     "ko": "승하차유형",
+     "type": "STRING",
+     "note": "승차, 환승, 하차",
+     "unit": ""
+    },
+    {
+     "en": "user_category",
+     "ko": "이용자구분",
+     "type": "STRING",
+     "note": "어린이, 청소년, 일반, 경로, 장애 일반/동반, 유공 일반/동반",
+     "unit": ""
+    },
+    {
+     "en": "pay_type",
+     "ko": "결제유형",
+     "type": "STRING",
+     "note": "카드",
+     "unit": ""
+    },
+    {
+     "en": "user_count",
+     "ko": "이용자 수",
+     "type": "INT",
+     "note": "이용자 수 (명)",
+     "unit": "명"
+    }
+   ]
+  },
+  {
+   "id": "3-05",
+   "category": "교통",
+   "title": "버스 승객별 이용 현황",
+   "description": "- 제주특별자치도 버스 승객별 이용 현황을 제공합니다. - 본 데이터는 일일 기준으로 누적 업데이트됩니다",
+   "export": "가능",
+   "provider": "제주특별자치도(티머니)",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "수집일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "user_id",
+     "ko": "사용자 식별자",
+     "type": "STRING",
+     "note": "사용자 식별자",
+     "unit": ""
+    },
+    {
+     "en": "route_id",
+     "ko": "버스 노선 아이디",
+     "type": "STRING",
+     "note": "버스 노선 아이디 (8자리)",
+     "unit": ""
+    },
+    {
+     "en": "route_name",
+     "ko": "버스 노선명",
+     "type": "STRING",
+     "note": "버스 노선 한글명",
+     "unit": ""
+    },
+    {
+     "en": "route_no",
+     "ko": "버스 노선 번호",
+     "type": "STRING",
+     "note": "버스 노선 번호",
+     "unit": ""
+    },
+    {
+     "en": "geton_datetime",
+     "ko": "승차일시",
+     "type": "STRING",
+     "note": "승차일시 (YYYYMMDDHHMMSS)",
+     "unit": ""
+    },
+    {
+     "en": "geton_station_id",
+     "ko": "승차정류소 아이디",
+     "type": "STRING",
+     "note": "승차정류소 아이디 (7자리)",
+     "unit": ""
+    },
+    {
+     "en": "geton_stataion_name",
+     "ko": "승차정류소명",
+     "type": "STRING",
+     "note": "승차정류소 한글명",
+     "unit": ""
+    },
+    {
+     "en": "geton_station_longitude",
+     "ko": "승차정류소 경도좌표",
+     "type": "STRING",
+     "note": "승차정류소 경도좌표",
+     "unit": ""
+    },
+    {
+     "en": "geton_station_latitude",
+     "ko": "승차정류소 위도좌표",
+     "type": "STRING",
+     "note": "승차정류소 위도좌표",
+     "unit": ""
+    },
+    {
+     "en": "getoff_datetime",
+     "ko": "하차일시",
+     "type": "STRING",
+     "note": "하차일시 (YYYYMMDDHHMMSS)",
+     "unit": ""
+    },
+    {
+     "en": "getoff_station_id",
+     "ko": "하차 정류소아이디",
+     "type": "STRING",
+     "note": "하차정류소 아이디 (7자리)",
+     "unit": ""
+    },
+    {
+     "en": "getoff_station_name",
+     "ko": "하차 정류소명",
+     "type": "STRING",
+     "note": "하차정류소 한글명",
+     "unit": ""
+    },
+    {
+     "en": "getoff_station_longitude",
+     "ko": "하차정류소 경도좌표",
+     "type": "STRING",
+     "note": "하차정류소 경도좌표",
+     "unit": ""
+    },
+    {
+     "en": "getoff_station_latitude",
+     "ko": "하차정류소 위도좌표",
+     "type": "STRING",
+     "note": "하차정류소 위도좌표",
+     "unit": ""
+    },
+    {
+     "en": "user_type",
+     "ko": "사용자 유형",
+     "type": "STRING",
+     "note": "어린이, 청소년, 일반, 경로, 장애 일반/동반, 유공 일반/동반",
+     "unit": ""
+    },
+    {
+     "en": "user_count",
+     "ko": "이용자수",
+     "type": "STRING",
+     "note": "이용자 수 (명)",
+     "unit": "명"
+    }
+   ]
+  },
+  {
+   "id": "3-06",
+   "category": "교통",
+   "title": "버스 카드 승하차 정보",
+   "description": "- 제주특별자치도 버스카드 승하차 정보를 제공합니다. - 본 데이터는 일일 기준으로 누적 업데이트됩니다",
+   "export": "가능",
+   "provider": "제주특별자치도(티머니)",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "recode_num",
+     "ko": "순번",
+     "type": "STRING",
+     "note": "레코드 구분 (10자리)",
+     "unit": ""
+    },
+    {
+     "en": "user_card_id",
+     "ko": "카드번호",
+     "type": "STRING",
+     "note": "카드번호 (16자리)",
+     "unit": ""
+    },
+    {
+     "en": "base_date",
+     "ko": "승차일",
+     "type": "STRING",
+     "note": "승차일 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "user_trans_id",
+     "ko": "트랜잭션 아이디",
+     "type": "STRING",
+     "note": "트랜잭션 아이디 (3자리)",
+     "unit": ""
+    },
+    {
+     "en": "trans_type_cd",
+     "ko": "교통수단코드",
+     "type": "STRING",
+     "note": "교통수단코드 (3자리)",
+     "unit": ""
+    },
+    {
+     "en": "user_transfer_count",
+     "ko": "환승횟수",
+     "type": "STRING",
+     "note": "환승횟수 (3자리)",
+     "unit": ""
+    },
+    {
+     "en": "bus_route_id",
+     "ko": "버스노선 아이디",
+     "type": "STRING",
+     "note": "버스노선 아이디 (8자리)",
+     "unit": ""
+    },
+    {
+     "en": "trans_cmp_id",
+     "ko": "교통사업자 아이디",
+     "type": "STRING",
+     "note": "교통사업자 아이디 (9자리)",
+     "unit": ""
+    },
+    {
+     "en": "vhc_id",
+     "ko": "차량 아이디",
+     "type": "STRING",
+     "note": "차량 아이디 (9자리)",
+     "unit": ""
+    },
+    {
+     "en": "runstart_time",
+     "ko": "운행출발일시",
+     "type": "STRING",
+     "note": "운행출발일시 (YYYYMMDDHHMISS)",
+     "unit": ""
+    },
+    {
+     "en": "user_geton_datetime",
+     "ko": "승차거래일시",
+     "type": "STRING",
+     "note": "승차거래일시 (YYYYMMDDHHMISS)",
+     "unit": ""
+    },
+    {
+     "en": "user_geton_station_id",
+     "ko": "승차정류장 아이디",
+     "type": "STRING",
+     "note": "승차정류장 아이디 (7자리)",
+     "unit": ""
+    },
+    {
+     "en": "user_getoff_datetime",
+     "ko": "하차거래일시",
+     "type": "STRING",
+     "note": "하차거래일시 (YYYYMMDDHHMISS)",
+     "unit": ""
+    },
+    {
+     "en": "user_getoff_station_id",
+     "ko": "하차정류장 아이디",
+     "type": "STRING",
+     "note": "하차정류장 아이디 (7자리)",
+     "unit": ""
+    },
+    {
+     "en": "user_category_cd_1",
+     "ko": "사용자구분1",
+     "type": "STRING",
+     "note": "어린이, 청소년, 일반, 경로, 장애 일반/동반, 유공 일반/동반, 기타",
+     "unit": ""
+    },
+    {
+     "en": "user_category_cd_2",
+     "ko": "사용자구분2",
+     "type": "STRING",
+     "note": "어린이, 청소년, 일반, 경로, 장애 일반/동반, 유공 일반/동반, 기타",
+     "unit": ""
+    },
+    {
+     "en": "user_category_cd_3",
+     "ko": "사용자구분3",
+     "type": "STRING",
+     "note": "어린이, 청소년, 일반, 경로, 장애 일반/동반, 유공 일반/동반, 기타",
+     "unit": ""
+    },
+    {
+     "en": "user_count_1",
+     "ko": "승객수1",
+     "type": "STRING",
+     "note": "승객수1",
+     "unit": ""
+    },
+    {
+     "en": "user_count_2",
+     "ko": "승객수2",
+     "type": "STRING",
+     "note": "승객수2",
+     "unit": ""
+    },
+    {
+     "en": "user_count_3",
+     "ko": "승객수3",
+     "type": "STRING",
+     "note": "승객수3",
+     "unit": ""
+    },
+    {
+     "en": "user_geton_fare",
+     "ko": "승차금액",
+     "type": "STRING",
+     "note": "승차금액 (원)",
+     "unit": "원"
+    },
+    {
+     "en": "user_getoff_fare",
+     "ko": "하차금액",
+     "type": "STRING",
+     "note": "하차금액 (원)",
+     "unit": "원"
+    },
+    {
+     "en": "driver_id",
+     "ko": "운전자 아이디",
+     "type": "STRING",
+     "note": "운전자 아이디 (6자리)",
+     "unit": ""
+    },
+    {
+     "en": "geton_fare_dt",
+     "ko": "승차정산일자",
+     "type": "STRING",
+     "note": "승차정산일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "getoff_fare_dt",
+     "ko": "하차정산일자",
+     "type": "STRING",
+     "note": "하차정산일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "user_distance",
+     "ko": "이용거리",
+     "type": "STRING",
+     "note": "승차~하차 버스 운행 거리",
+     "unit": ""
+    },
+    {
+     "en": "penalty_cd",
+     "ko": "패널티코드",
+     "type": "STRING",
+     "note": "패널티코드",
+     "unit": ""
+    },
+    {
+     "en": "penalty_fare",
+     "ko": "패널티금액",
+     "type": "STRING",
+     "note": "패널티금액",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "3-07",
+   "category": "교통",
+   "title": "도로 구간 정보",
+   "description": "- 제주특별자치도 도로 구간 정보를 제공합니다. - 본 데이터는 일일 기준으로 누적 업데이트됩니다",
+   "export": "가능",
+   "provider": "제주특별자치도(교통정보센터)",
+   "columns": [
+    {
+     "en": "link_id",
+     "ko": "링크 아이디",
+     "type": "STRING",
+     "note": "링크 아이디 (10자리)",
+     "unit": ""
+    },
+    {
+     "en": "start_node_id",
+     "ko": "시작노드 아이디",
+     "type": "STRING",
+     "note": "시작노드 아이디 (10자리)",
+     "unit": ""
+    },
+    {
+     "en": "end_node_id",
+     "ko": "종료노드 아이디",
+     "type": "STRING",
+     "note": "종료노드 아이디 (10자리)",
+     "unit": ""
+    },
+    {
+     "en": "road_in_use",
+     "ko": "도로 사용 여부",
+     "type": "STRING",
+     "note": "사용 0, 미사용 1",
+     "unit": ""
+    },
+    {
+     "en": "lane_count",
+     "ko": "차로수",
+     "type": "DOUBLE",
+     "note": "1, 2, 3, 4",
+     "unit": ""
+    },
+    {
+     "en": "road_rating",
+     "ko": "도로등급",
+     "type": "STRING",
+     "note": "103, 105, 106, 107",
+     "unit": ""
+    },
+    {
+     "en": "road_name",
+     "ko": "도로명",
+     "type": "STRING",
+     "note": "도로 한글명",
+     "unit": ""
+    },
+    {
+     "en": "multi_linked",
+     "ko": "중용구간 여부",
+     "type": "STRING",
+     "note": "독립구간 0, 중용구간 1",
+     "unit": ""
+    },
+    {
+     "en": "connect_code",
+     "ko": "연결로 코드",
+     "type": "STRING",
+     "note": "연결로 코드 (3자리)",
+     "unit": ""
+    },
+    {
+     "en": "maximum_speed_limit",
+     "ko": "최고속도제한",
+     "type": "STRING",
+     "note": "최소속도 제한 (km) : 000, 20, 30, 40, 50, 60, 70",
+     "unit": "km"
+    },
+    {
+     "en": "vehicle_restricted",
+     "ko": "통과제한차량",
+     "type": "STRING",
+     "note": "0, 3, 60",
+     "unit": ""
+    },
+    {
+     "en": "weight_restricted",
+     "ko": "통과제한하중",
+     "type": "STRING",
+     "note": "통과제한하중(kg): 0, 18000, 24000, 32000, 32400, 43200, 50000",
+     "unit": ""
+    },
+    {
+     "en": "height_restricted",
+     "ko": "통과제한높이",
+     "type": "STRING",
+     "note": "통과제한높이(cm): 0, 400, 420, 430, 450",
+     "unit": ""
+    },
+    {
+     "en": "road_type",
+     "ko": "도로 유형",
+     "type": "STRING",
+     "note": "도로 유형 (3자리)",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "3-08",
+   "category": "교통",
+   "title": "도로 노드 정보",
+   "description": "- 제주특별자치도 도로 노드 정보를 제공합니다. - 본 데이터는 일일 기준으로 누적 업데이트됩니다",
+   "export": "가능",
+   "provider": "제주특별자치도(교통정보센터)",
+   "columns": [
+    {
+     "en": "node_id",
+     "ko": "노드 아이디",
+     "type": "STRING",
+     "note": "노드 아이디 (10자리)",
+     "unit": ""
+    },
+    {
+     "en": "node_name",
+     "ko": "교차로명칭",
+     "type": "STRING",
+     "note": "교차로 한글명칭",
+     "unit": ""
+    },
+    {
+     "en": "latitude",
+     "ko": "위도",
+     "type": "DOUBLE",
+     "note": "위도",
+     "unit": ""
+    },
+    {
+     "en": "longitude",
+     "ko": "경도",
+     "type": "DOUBLE",
+     "note": "경도",
+     "unit": ""
+    },
+    {
+     "en": "turn_restricted",
+     "ko": "회전제한 유무",
+     "type": "STRING",
+     "note": "있음, 없음",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "3-09",
+   "category": "교통",
+   "title": "일일 교통량 정보",
+   "description": "- 제주특별자치도 일일 교통량 정보를 제공합니다. - 본 데이터는 일일 기준으로 누적 업데이트됩니다",
+   "export": "가능",
+   "provider": "제주특별자치도(교통정보센터)",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "수집일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "day_of_week",
+     "ko": "요일",
+     "type": "STRING",
+     "note": "월~일요일",
+     "unit": ""
+    },
+    {
+     "en": "link_id",
+     "ko": "링크 아이디",
+     "type": "STRING",
+     "note": "링크 아이디 (10자리)",
+     "unit": ""
+    },
+    {
+     "en": "average_speed",
+     "ko": "평균 속도",
+     "type": "INT",
+     "note": "평균 속도 (km)",
+     "unit": "km"
+    },
+    {
+     "en": "average_time",
+     "ko": "평균 소요 시간",
+     "type": "INT",
+     "note": "평균 소요 시간 (초)",
+     "unit": "초"
+    }
+   ]
+  },
+  {
+   "id": "3-10",
+   "category": "교통",
+   "title": "일/시간대별 교통량 정보",
+   "description": "- 제주특별자치도 일/시간대별 교통량 정보를 제공합니다. - 본 데이터는 일일 기준으로 누적 업데이트됩니다",
+   "export": "가능",
+   "provider": "제주특별자치도(교통정보센터)",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "수집일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "day_of_week",
+     "ko": "요일",
+     "type": "STRING",
+     "note": "월~일",
+     "unit": ""
+    },
+    {
+     "en": "base_hour",
+     "ko": "시간대",
+     "type": "STRING",
+     "note": "00~23",
+     "unit": ""
+    },
+    {
+     "en": "link_id",
+     "ko": "링크 아이디",
+     "type": "STRING",
+     "note": "링크 아이디 (10자리)",
+     "unit": ""
+    },
+    {
+     "en": "average_speed",
+     "ko": "평균 속도",
+     "type": "INT",
+     "note": "평균 속도 (km)",
+     "unit": "km"
+    },
+    {
+     "en": "average_time",
+     "ko": "평균 소요 시간",
+     "type": "INT",
+     "note": "평균 소요 시간 (초)",
+     "unit": "초"
+    }
+   ]
+  },
+  {
+   "id": "4-01",
+   "category": "통신",
+   "title": "와이파이 AP 현황(고정형, 최신)",
+   "description": "- 제주특별자치도 와이파이(고정형) AP 현황을 제공합니다. - 본 데이터는 2019. 12. 31 기준으로 등록된 자료로 비정기적으로 업데이트 됩니다.",
+   "export": "가능",
+   "provider": "제주특별자치도",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "기준일",
+     "type": "VARCHAR",
+     "note": "기준일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "manage_no",
+     "ko": "관리번호",
+     "type": "STRING",
+     "note": "관리번호 (8자리)",
+     "unit": ""
+    },
+    {
+     "en": "mac_address",
+     "ko": "MAC주소",
+     "type": "STRING",
+     "note": "암호화된 MAC주소",
+     "unit": ""
+    },
+    {
+     "en": "ap_group_name",
+     "ko": "장소명칭",
+     "type": "STRING",
+     "note": "장소명칭",
+     "unit": ""
+    },
+    {
+     "en": "install_location_detail",
+     "ko": "AP설치위치",
+     "type": "STRING",
+     "note": "AP 설치위치",
+     "unit": ""
+    },
+    {
+     "en": "open_date",
+     "ko": "개통일",
+     "type": "STRING",
+     "note": "개통일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "category",
+     "ko": "카테고리",
+     "type": "STRING",
+     "note": "AP위치별 카테고리",
+     "unit": ""
+    },
+    {
+     "en": "category_detail",
+     "ko": "상세카테고리",
+     "type": "STRING",
+     "note": "AP위치별 상세 카테고리",
+     "unit": ""
+    },
+    {
+     "en": "address_dong",
+     "ko": "주소",
+     "type": "STRING",
+     "note": "주소 (동, 리 단위)",
+     "unit": ""
+    },
+    {
+     "en": "address_detail",
+     "ko": "상세주소",
+     "type": "STRING",
+     "note": "상세주소",
+     "unit": ""
+    },
+    {
+     "en": "latitude",
+     "ko": "위도",
+     "type": "STRING",
+     "note": "위도",
+     "unit": ""
+    },
+    {
+     "en": "longitude",
+     "ko": "경도",
+     "type": "STRING",
+     "note": "경도",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "4-02",
+   "category": "통신",
+   "title": "와이파이 AP 현황(고정형, 과거)",
+   "description": "- 제주특별자치도 와이파이(고정형) AP 현황을 제공합니다. - 본 데이터는 2019. 12. 31 이전 등록된 자료입니다.",
+   "export": "가능",
+   "provider": "제주특별자치도",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "기준일",
+     "type": "VARCHAR",
+     "note": "기준일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "mac_address",
+     "ko": "MAC주소",
+     "type": "STRING",
+     "note": "암호화된 MAC주소",
+     "unit": ""
+    },
+    {
+     "en": "ap_install_place",
+     "ko": "설치장소",
+     "type": "STRING",
+     "note": "장소명칭",
+     "unit": ""
+    },
+    {
+     "en": "install_location_detail",
+     "ko": "설치장소상세",
+     "type": "STRING",
+     "note": "AP 설치위치",
+     "unit": ""
+    },
+    {
+     "en": "open_date",
+     "ko": "개통일",
+     "type": "STRING",
+     "note": "개통일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "category",
+     "ko": "카테고리",
+     "type": "STRING",
+     "note": "AP위치별 카테고리",
+     "unit": ""
+    },
+    {
+     "en": "address_dong",
+     "ko": "주소",
+     "type": "STRING",
+     "note": "주소 (동, 리 단위)",
+     "unit": ""
+    },
+    {
+     "en": "address_detail",
+     "ko": "상세주소",
+     "type": "STRING",
+     "note": "상세주소",
+     "unit": ""
+    },
+    {
+     "en": "latitude",
+     "ko": "위도",
+     "type": "STRING",
+     "note": "위도",
+     "unit": ""
+    },
+    {
+     "en": "longitude",
+     "ko": "경도",
+     "type": "STRING",
+     "note": "경도",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "4-03",
+   "category": "통신",
+   "title": "와이파이 AP 현황(이동형)",
+   "description": "- 제주특별자치도 와이파이(이동형) AP 현황을 제공합니다. - 본 데이터는 2018. 4. 22 기준으로 등록된 자료로 비정기적으로 업데이트 됩니다.",
+   "export": "가능",
+   "provider": "제주특별자치도",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "기준일",
+     "type": "VARCHAR",
+     "note": "기준일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "mac_address",
+     "ko": "MAC주소",
+     "type": "STRING",
+     "note": "암호화된 MAC주소",
+     "unit": ""
+    },
+    {
+     "en": "company_name",
+     "ko": "회사명",
+     "type": "STRING",
+     "note": "장소명칭",
+     "unit": ""
+    },
+    {
+     "en": "bus_num",
+     "ko": "버스번호",
+     "type": "STRING",
+     "note": "AP 설치위치",
+     "unit": ""
+    },
+    {
+     "en": "open_date",
+     "ko": "개통일",
+     "type": "STRING",
+     "note": "개통일자 (YYYYMMDD)",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "4-04",
+   "category": "통신",
+   "title": "와이파이 이용 현황",
+   "description": "- 제주특별자치도 와이파이 이용 현황을 제공합니다. - age 컬럼은 2017.1.5. 기준으로 이전 데이터는 출생년월, 이후는 연령대로 입력됩니다. - 기간 : 2016. 11. 11 ~ 2020. 09. 30",
+   "export": "가능",
+   "provider": "제주특별자치도",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "기준일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "user_id",
+     "ko": "사용자 아이디",
+     "type": "STRING",
+     "note": "사용자 아이디",
+     "unit": ""
+    },
+    {
+     "en": "mac_address",
+     "ko": "맥어드레스",
+     "type": "STRING",
+     "note": "AP 맥 어드레스",
+     "unit": ""
+    },
+    {
+     "en": "upload",
+     "ko": "업로드 패킷량",
+     "type": "BIGINT",
+     "note": "업로드 패킷량 (byte)",
+     "unit": ""
+    },
+    {
+     "en": "download",
+     "ko": "다운로드 패킷량",
+     "type": "BIGINT",
+     "note": "다운로드 패킷량 (byte)",
+     "unit": ""
+    },
+    {
+     "en": "session_time",
+     "ko": "서비스 사용시간",
+     "type": "BIGINT",
+     "note": "서비스 사용시간 (초)",
+     "unit": "초"
+    },
+    {
+     "en": "nationality",
+     "ko": "국적",
+     "type": "STRING",
+     "note": "246개 국적",
+     "unit": ""
+    },
+    {
+     "en": "province",
+     "ko": "시도",
+     "type": "STRING",
+     "note": "17개 시도, NULL",
+     "unit": ""
+    },
+    {
+     "en": "gender",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남성, 여성",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령",
+     "type": "STRING",
+     "note": "생년월일 또는 연령대",
+     "unit": ""
+    },
+    {
+     "en": "visit_type",
+     "ko": "방문유형",
+     "type": "STRING",
+     "note": "거주, 업무, 관광, 국제회의 및 인센티브 투어, 기타",
+     "unit": ""
+    },
+    {
+     "en": "ap_type",
+     "ko": "AP유형",
+     "type": "STRING",
+     "note": "고정형, 이동형, 알수없음",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "4-05",
+   "category": "통신",
+   "title": "와이파이 AP별 이용 현황",
+   "description": "- 제주특별자치도 와이파이 이용 현황을 제공합니다. - 본 데이터는 2020. 10. 01 ~ 현재까지 일일기준 누적 업데이트 됩니다.",
+   "export": "가능",
+   "provider": "제주특별자치도",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "기준일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "user_id",
+     "ko": "사용자 아이디",
+     "type": "STRING",
+     "note": "사용자 아이디",
+     "unit": ""
+    },
+    {
+     "en": "mac_address",
+     "ko": "맥어드레스",
+     "type": "STRING",
+     "note": "AP 맥 어드레스",
+     "unit": ""
+    },
+    {
+     "en": "upload",
+     "ko": "업로드 패킷량",
+     "type": "BIGINT",
+     "note": "업로드 패킷량 (byte)",
+     "unit": ""
+    },
+    {
+     "en": "download",
+     "ko": "다운로드 패킷량",
+     "type": "BIGINT",
+     "note": "다운로드 패킷량 (byte)",
+     "unit": ""
+    },
+    {
+     "en": "session_time",
+     "ko": "서비스 사용시간",
+     "type": "BIGINT",
+     "note": "서비스 사용시간 (초)",
+     "unit": "초"
+    },
+    {
+     "en": "nationality",
+     "ko": "국적",
+     "type": "STRING",
+     "note": "246개 국적",
+     "unit": ""
+    },
+    {
+     "en": "province",
+     "ko": "시도",
+     "type": "STRING",
+     "note": "17개 시도, NULL",
+     "unit": ""
+    },
+    {
+     "en": "gender",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남성, 여성",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령",
+     "type": "STRING",
+     "note": "연령대",
+     "unit": ""
+    },
+    {
+     "en": "visit_type",
+     "ko": "방문유형",
+     "type": "STRING",
+     "note": "거주, 업무, 관광, 국제회의 및 인센티브 투어, 기타",
+     "unit": ""
+    },
+    {
+     "en": "ap_type",
+     "ko": "AP유형",
+     "type": "STRING",
+     "note": "고정형, 이동형, 알수없음",
+     "unit": ""
+    },
+    {
+     "en": "ap_category",
+     "ko": "AP카테고리",
+     "type": "STRING",
+     "note": "AP 위치 카테고리",
+     "unit": ""
+    },
+    {
+     "en": "ap_place",
+     "ko": "AP장소",
+     "type": "STRING",
+     "note": "AP 설치 장소",
+     "unit": ""
+    },
+    {
+     "en": "ap_place_detail",
+     "ko": "AP상세장소",
+     "type": "STRING",
+     "note": "AP 설치 상세 장소",
+     "unit": ""
+    },
+    {
+     "en": "ap_latitude",
+     "ko": "AP위도",
+     "type": "STRING",
+     "note": "AP 설치 위도",
+     "unit": ""
+    },
+    {
+     "en": "ap_longitude",
+     "ko": "AP경도",
+     "type": "STRING",
+     "note": "AP 설치 경도",
+     "unit": ""
+    },
+    {
+     "en": "ap_address_detail",
+     "ko": "AP주소",
+     "type": "STRING",
+     "note": "AP 위치 주소",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "4-06",
+   "category": "통신",
+   "title": "와이파이 일별 이용자 현황",
+   "description": "- 제주특별자치도 와이파이 일별 이용자 현황을 제공합니다. - 본 데이터는 2017. 06. 03 ~ 현재까지 일일기준 누적 업데이트 됩니다.",
+   "export": "가능",
+   "provider": "제주특별자치도",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "기준일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "day_of_week",
+     "ko": "요일",
+     "type": "STRING",
+     "note": "월~일요일",
+     "unit": ""
+    },
+    {
+     "en": "gender",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남성, 여성",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "0, 10, 20, 30, 40, 50, 60",
+     "unit": ""
+    },
+    {
+     "en": "nationality",
+     "ko": "국적",
+     "type": "STRING",
+     "note": "246개 국적",
+     "unit": ""
+    },
+    {
+     "en": "province",
+     "ko": "시도",
+     "type": "STRING",
+     "note": "17개 시도, NULL",
+     "unit": ""
+    },
+    {
+     "en": "visit_type",
+     "ko": "방문형태",
+     "type": "STRING",
+     "note": "거주, 업무, 관광, 국제회의 및 인센티브 투어, 기타",
+     "unit": ""
+    },
+    {
+     "en": "user_count",
+     "ko": "이용자수",
+     "type": "INT",
+     "note": "이용자수 (명)",
+     "unit": "명"
+    }
+   ]
+  },
+  {
+   "id": "4-07",
+   "category": "통신",
+   "title": "내국인 유동인구(50m격자)",
+   "description": "- KT, SKT의 50m 격자단위 일별, 시간대별, 성별, 연령대별 유동인구를 제공합니다. - 기간: 2017. 01. 01 ~ 2022.06.30 일일기준 누적 업데이트 (KT) - 기간: 2022. 07. 01 ~ 현재까지 일일기준 누적 업데이트 (SKT) - 2022.07.01 부터 age 컬럼의 데이터 형식이 다름 (제공처가 KT에서 SKT로 변경) - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(SKT, KT)",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "기준일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "time",
+     "ko": "시간",
+     "type": "STRING",
+     "note": "01~24시",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남성, 여성",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "KT 00, 10, 20, 30, 40, 50, 60, 70, 80 SKT 1014, 1519, 2024, 2529, 3034, 3539, 4044, 4549, 5054, 5559, 6064, 6569, 7000",
+     "unit": ""
+    },
+    {
+     "en": "grid",
+     "ko": "격자코드",
+     "type": "STRING",
+     "note": "50×50 격자코드 (7자리)",
+     "unit": ""
+    },
+    {
+     "en": "resd_pop_cnt",
+     "ko": "거주인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 거주인구 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "work_pop_cnt",
+     "ko": "근무인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 근무인구 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "visit_pop_cnt",
+     "ko": "방문인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 방문인구 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "resd",
+     "ko": "거주지행정구역",
+     "type": "STRING",
+     "note": "제주, 그외, 알수없음",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "4-08",
+   "category": "통신",
+   "title": "장기체류 외국인 유동인구(50m격자)",
+   "description": "- KT, SKT의 50m 격자단위 일별, 유입국가별, 시간대별 장기체류 외국인 유동인구를 제공합니다. - 기간: 2017. 01. 01 ~ 2022.06.30 일일기준 누적 업데이트 (KT) - 기간: 2022. 07. 01 ~ 2025.04.30 일일기준 누적 업데이트 (SKT) - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(SKT, KT)",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "기준일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "time",
+     "ko": "시간",
+     "type": "STRING",
+     "note": "01~24시",
+     "unit": ""
+    },
+    {
+     "en": "nationality",
+     "ko": "국적코드",
+     "type": "STRING",
+     "note": "31개 국적 (영문약어)",
+     "unit": ""
+    },
+    {
+     "en": "grid",
+     "ko": "격자코드",
+     "type": "STRING",
+     "note": "50×50 격자코드 (7자리)",
+     "unit": ""
+    },
+    {
+     "en": "resd_pop_cnt",
+     "ko": "거주인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 거주인구 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "work_pop_cnt",
+     "ko": "근무인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 근무인구 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "visit_pop_cnt",
+     "ko": "방문인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 방문인구 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "resd",
+     "ko": "거주지행정구역",
+     "type": "STRING",
+     "note": "제주, 그외",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "4-09",
+   "category": "통신",
+   "title": "단기체류 외국인 유동인구(50m격자)",
+   "description": "- KT, SKT의 50m 격자단위 일별, 유입국가별, 시간대별 단기체류 외국인 유동인구를 제공합니다. - 기간: 2017. 01. 01 ~ 2022.06.30 일일기준 누적 업데이트 (KT) - 기간: 2022. 07. 01 ~ 2025.04.30 일일기준 누적 업데이트 (SKT) - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(SKT, KT)",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "기준일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "time",
+     "ko": "시간",
+     "type": "STRING",
+     "note": "01~24시",
+     "unit": ""
+    },
+    {
+     "en": "nationality",
+     "ko": "국적",
+     "type": "STRING",
+     "note": "31개 국적 (영문약어)",
+     "unit": ""
+    },
+    {
+     "en": "grid",
+     "ko": "격자코드",
+     "type": "STRING",
+     "note": "50×50 격자코드 (7자리)",
+     "unit": ""
+    },
+    {
+     "en": "visit_pop_cnt",
+     "ko": "방문인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 방문인구 (명)",
+     "unit": "명"
+    }
+   ]
+  },
+  {
+   "id": "4-10",
+   "category": "통신",
+   "title": "내국인 유동인구(읍면동)_v01",
+   "description": "- KT, SKT의 일별, 성별, 연령대별 내국인 유동인구를 제공합니다. - 기간: 2017. 01. 01 ~ 2022.06.30 일일기준 누적 업데이트 (KT) - 기간: 2022. 07. 01 ~ 2025.04.30 일일기준 누적 업데이트 (SKT) - 2022.07.01 부터 age 컬럼의 데이터 형식이 다름 (제공처가 KT에서 SKT로 변경) - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(SKT, KT)",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "기준일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "time",
+     "ko": "시간",
+     "type": "STRING",
+     "note": "01~24시",
+     "unit": ""
+    },
+    {
+     "en": "emd_cd",
+     "ko": "행정동코드",
+     "type": "STRING",
+     "note": "43개 행정동 코드 (8자리)",
+     "unit": ""
+    },
+    {
+     "en": "emd_nm",
+     "ko": "행정동명",
+     "type": "STRING",
+     "note": "43개 행정동 한글명",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남성, 여성",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "KT 00, 10, 20, 30, 40, 50, 60, 70, 80 SKT 1014, 1519, 2024, 2529, 3034, 3539, 4044, 4549, 5054, 5559, 6064, 6569, 7000",
+     "unit": ""
+    },
+    {
+     "en": "resd_pop_cnt",
+     "ko": "거주인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 거주인구 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "work_pop_cnt",
+     "ko": "근무인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 근무인구 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "visit_pop_cnt",
+     "ko": "방문인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 방문인구 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "resd",
+     "ko": "거주지행정구역",
+     "type": "STRING",
+     "note": "제주, 그외",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "4-11",
+   "category": "통신",
+   "title": "내국인 유동인구(읍면동)_v02",
+   "description": "- SKT의 일별, 성별, 연령대별 내국인 유동인구를 제공합니다. - 기간: 2025. 05. 01 ~ 현재까지 일일기준 누적 업데이트 (SKT) - v01과 v02의 차이(변경된점): 지역구분 컬럼 추가 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(SKT)",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "기준일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "time",
+     "ko": "시간",
+     "type": "STRING",
+     "note": "01~24시",
+     "unit": ""
+    },
+    {
+     "en": "dstrct_se",
+     "ko": "지역구분",
+     "type": "STRING",
+     "note": "7개 권역 (제주시 동부, 제주시 중부(동), 제주시 중부(서), 제주시 서부, 서귀포시 동부, 서귀포시 중부, 서귀포시 서부)",
+     "unit": ""
+    },
+    {
+     "en": "emd_cd",
+     "ko": "행정동코드",
+     "type": "STRING",
+     "note": "43개 행정동 코드 (8자리)",
+     "unit": ""
+    },
+    {
+     "en": "emd_nm",
+     "ko": "행정동명",
+     "type": "STRING",
+     "note": "43개 행정동 한글명",
+     "unit": ""
+    },
+    {
+     "en": "sex",
+     "ko": "성별",
+     "type": "STRING",
+     "note": "남성, 여성",
+     "unit": ""
+    },
+    {
+     "en": "age",
+     "ko": "연령대",
+     "type": "STRING",
+     "note": "KT 00, 10, 20, 30, 40, 50, 60, 70, 80 SKT 1014, 1519, 2024, 2529, 3034, 3539, 4044, 4549, 5054, 5559, 6064, 6569, 7000",
+     "unit": ""
+    },
+    {
+     "en": "resd_pop_cnt",
+     "ko": "거주인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 거주인구 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "work_pop_cnt",
+     "ko": "근무인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 근무인구 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "visit_pop_cnt",
+     "ko": "방문인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 방문인구 (명)",
+     "unit": "명"
+    },
+    {
+     "en": "resd",
+     "ko": "거주지행정구역",
+     "type": "STRING",
+     "note": "제주, 그외",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "4-12",
+   "category": "통신",
+   "title": "장기체류 외국인 유동인구(읍면동)_v01",
+   "description": "- KT, SKT의 일별, 국가별 장기체류 외국인 유동인구를 제공합니다. - 기간: 2018. 01. 01 ~ 2022.06.30 일일기준 누적 업데이트 (KT) - 기간: 2022. 07. 01 ~ 2025.03.31 일일기준 누적 업데이트 (SKT) - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(SKT, KT)",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "기준일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "time",
+     "ko": "시간",
+     "type": "STRING",
+     "note": "01~24시",
+     "unit": ""
+    },
+    {
+     "en": "nationality",
+     "ko": "국적코드",
+     "type": "STRING",
+     "note": "31개 국적 (영문약어)",
+     "unit": ""
+    },
+    {
+     "en": "emd_cd",
+     "ko": "행정동코드",
+     "type": "STRING",
+     "note": "43개 행정동 코드 (8자리)",
+     "unit": ""
+    },
+    {
+     "en": "emd_nm",
+     "ko": "행정동명",
+     "type": "STRING",
+     "note": "43개 행정동 한글명",
+     "unit": ""
+    },
+    {
+     "en": "resd_pop_cnt",
+     "ko": "거주인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 거주인구 (원)",
+     "unit": "원"
+    },
+    {
+     "en": "work_pop_cnt",
+     "ko": "근무인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 근무인구 (원)",
+     "unit": "원"
+    },
+    {
+     "en": "visit_pop_cnt",
+     "ko": "방문인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 방문인구 (원)",
+     "unit": "원"
+    },
+    {
+     "en": "resd",
+     "ko": "거주지행정구역",
+     "type": "STRING",
+     "note": "제주, 그외",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "4-13",
+   "category": "통신",
+   "title": "장기체류 외국인 유동인구(읍면동)_v02",
+   "description": "- SKT의 일별, 국가별 장기체류 외국인 유동인구를 제공합니다. - 기간: 2025 .04. 01 ~현재까지 일일기준 누적 업데이트 - v01과 v02의 차이(변경된점): 지역구분 컬럼 추가 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(SKT)",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "기준일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "time",
+     "ko": "시간",
+     "type": "STRING",
+     "note": "01~24시",
+     "unit": ""
+    },
+    {
+     "en": "dstrct_se",
+     "ko": "지역구분",
+     "type": "STRING",
+     "note": "7개 권역 (제주시 동부, 제주시 중부(동), 제주시 중부(서), 제주시 서부, 서귀포시 동부, 서귀포시 중부, 서귀포시 서부)",
+     "unit": ""
+    },
+    {
+     "en": "nationality",
+     "ko": "국적코드",
+     "type": "STRING",
+     "note": "31개 국적 (영문약어)",
+     "unit": ""
+    },
+    {
+     "en": "emd_cd",
+     "ko": "행정동코드",
+     "type": "STRING",
+     "note": "43개 행정동 코드 (8자리)",
+     "unit": ""
+    },
+    {
+     "en": "emd_nm",
+     "ko": "행정동명",
+     "type": "STRING",
+     "note": "43개 행정동 한글명",
+     "unit": ""
+    },
+    {
+     "en": "resd_pop_cnt",
+     "ko": "거주인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 거주인구 (원)",
+     "unit": "원"
+    },
+    {
+     "en": "work_pop_cnt",
+     "ko": "근무인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 근무인구 (원)",
+     "unit": "원"
+    },
+    {
+     "en": "visit_pop_cnt",
+     "ko": "방문인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 방문인구 (원)",
+     "unit": "원"
+    },
+    {
+     "en": "resd",
+     "ko": "거주지행정구역",
+     "type": "STRING",
+     "note": "제주, 그외",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "4-14",
+   "category": "통신",
+   "title": "단기체류 외국인 유동인구(읍면동)_v01",
+   "description": "- KT, SKT의 일별, 국가별 단기체류 외국인 유동인구를 제공합니다. - 기간: 2017. 01. 01 ~ 2022.06.30 일일기준 누적 업데이트 (KT) - 기간: 2022. 07. 01 ~ 2025.03.31 일일기준 누적 업데이트 (SKT) - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(SKT, KT)",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "기준일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "time",
+     "ko": "시간",
+     "type": "STRING",
+     "note": "01~24시",
+     "unit": ""
+    },
+    {
+     "en": "nationality",
+     "ko": "국적코드",
+     "type": "STRING",
+     "note": "31개 국적 (영문약어)",
+     "unit": ""
+    },
+    {
+     "en": "emd_cd",
+     "ko": "행정동코드",
+     "type": "STRING",
+     "note": "43개 행정동 코드 (8자리)",
+     "unit": ""
+    },
+    {
+     "en": "emd_nm",
+     "ko": "행정동명",
+     "type": "STRING",
+     "note": "43개 행정동 한글명",
+     "unit": ""
+    },
+    {
+     "en": "visit_pop_cnt",
+     "ko": "방문인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 방문인구 (명)",
+     "unit": "명"
+    }
+   ]
+  },
+  {
+   "id": "4-15",
+   "category": "통신",
+   "title": "단기체류 외국인 유동인구(읍면동)_v02",
+   "description": "- SKT의 일별, 국가별 단기체류 외국인 유동인구를 제공합니다. - 기간: 2025 .04. 01 ~현재까지 일일기준 누적 업데이트 - v01과 v02의 차이(변경된점): 지역구분 컬럼 추가 - 본 데이터는 분석, 시각화 등 가공 형태로만 반출 가능합니다.",
+   "export": "불가능",
+   "provider": "제주특별자치도(SKT)",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "기준일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "time",
+     "ko": "시간",
+     "type": "STRING",
+     "note": "01~24시",
+     "unit": ""
+    },
+    {
+     "en": "dstrct_se",
+     "ko": "지역구분",
+     "type": "STRING",
+     "note": "7개 권역 (제주시 동부, 제주시 중부(동), 제주시 중부(서), 제주시 서부, 서귀포시 동부, 서귀포시 중부, 서귀포시 서부)",
+     "unit": ""
+    },
+    {
+     "en": "nationality",
+     "ko": "국적코드",
+     "type": "STRING",
+     "note": "31개 국적 (영문약어)",
+     "unit": ""
+    },
+    {
+     "en": "emd_cd",
+     "ko": "행정동코드",
+     "type": "STRING",
+     "note": "43개 행정동 코드 (8자리)",
+     "unit": ""
+    },
+    {
+     "en": "emd_nm",
+     "ko": "행정동명",
+     "type": "STRING",
+     "note": "43개 행정동 한글명",
+     "unit": ""
+    },
+    {
+     "en": "visit_pop_cnt",
+     "ko": "방문인구",
+     "type": "STRING",
+     "note": "해당 시각 정각 측정 방문인구 (명)",
+     "unit": "명"
+    }
+   ]
+  },
+  {
+   "id": "5-01",
+   "category": "환경",
+   "title": "날씨 관측소 정보",
+   "description": "- 제주특별자치도 날씨 관측소 정보를 제공합니다. - 본 데이터는 농업기술원의 데이터 입니다.",
+   "export": "가능",
+   "provider": "제주특별자치도(농업기술원)",
+   "columns": [
+    {
+     "en": "observatory_code",
+     "ko": "관측소코드",
+     "type": "STRING",
+     "note": "관측소 코드 (3자리)",
+     "unit": ""
+    },
+    {
+     "en": "observatory_name",
+     "ko": "관측소명",
+     "type": "STRING",
+     "note": "관측소 한글명",
+     "unit": ""
+    },
+    {
+     "en": "start_date",
+     "ko": "시작일",
+     "type": "STRING",
+     "note": "관측 시작일",
+     "unit": ""
+    },
+    {
+     "en": "end_date",
+     "ko": "종료일",
+     "type": "STRING",
+     "note": "관측 종료일",
+     "unit": ""
+    },
+    {
+     "en": "management_office",
+     "ko": "관리관서",
+     "type": "STRING",
+     "note": "제주지방기상청(184), 기상청 제주지방기상청 관측과",
+     "unit": ""
+    },
+    {
+     "en": "longitude",
+     "ko": "경도",
+     "type": "DOUBLE",
+     "note": "관측소 경도",
+     "unit": ""
+    },
+    {
+     "en": "latitude",
+     "ko": "위도",
+     "type": "DOUBLE",
+     "note": "관측소 위도",
+     "unit": ""
+    },
+    {
+     "en": "legal_dongri_code",
+     "ko": "법정동리코드",
+     "type": "STRING",
+     "note": "관측소 법정동리코드 (10자리)",
+     "unit": ""
+    },
+    {
+     "en": "sea_level_altitude",
+     "ko": "노장해발고도",
+     "type": "DOUBLE",
+     "note": "관측소의 해발고도 (m)",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "5-02",
+   "category": "환경",
+   "title": "일일 날씨 정보",
+   "description": "- 제주특별자치도 일일 날씨 정보를 제공합니다. - 본 데이터는 일일 기준으로 누적 업데이트 됩니다.",
+   "export": "가능",
+   "provider": "제주특별자치도",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "날짜",
+     "type": "STRING",
+     "note": "측정일자",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "observatory_code",
+     "ko": "관측소 코드",
+     "type": "STRING",
+     "note": "관측소 코드 (3자리)",
+     "unit": ""
+    },
+    {
+     "en": "average_temperature",
+     "ko": "평균 기온",
+     "type": "DOUBLE",
+     "note": "평균 기온 (°C)",
+     "unit": ""
+    },
+    {
+     "en": "lowest_temperature",
+     "ko": "최저 기온",
+     "type": "DOUBLE",
+     "note": "최저 기온 (°C)",
+     "unit": ""
+    },
+    {
+     "en": "lowest_temperature_time",
+     "ko": "최저 기온 시각",
+     "type": "STRING",
+     "note": "최저 기온 시각 (hhmi)",
+     "unit": ""
+    },
+    {
+     "en": "highest_temperature",
+     "ko": "최고 기온",
+     "type": "DOUBLE",
+     "note": "최고기온 (°C)",
+     "unit": ""
+    },
+    {
+     "en": "highest_temperature_time",
+     "ko": "최고 기온 시각",
+     "type": "STRING",
+     "note": "최고 기온 시각 (hhmi)",
+     "unit": ""
+    },
+    {
+     "en": "daily_rainfall",
+     "ko": "일강수량",
+     "type": "DOUBLE",
+     "note": "일강수량 (mm)",
+     "unit": ""
+    },
+    {
+     "en": "maximum_wind_speed",
+     "ko": "최대 순간 풍속",
+     "type": "DOUBLE",
+     "note": "최대 순간 풍속 (m/s)",
+     "unit": ""
+    },
+    {
+     "en": "maximum_wind_speed_time",
+     "ko": "최대 순간 풍속 시간",
+     "type": "STRING",
+     "note": "최대 순간 풍속 시간 (hhmi)",
+     "unit": ""
+    },
+    {
+     "en": "average_wind_speed",
+     "ko": "평균 풍속",
+     "type": "DOUBLE",
+     "note": "평균 풍속 (m/s)",
+     "unit": ""
+    },
+    {
+     "en": "maximum_wind_speed_direction",
+     "ko": "최대 순간 풍속 풍향",
+     "type": "DOUBLE",
+     "note": "최대 순간 풍속 풍향 (degree)",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "5-03",
+   "category": "환경",
+   "title": "종량제봉투판매실적",
+   "description": "- 제주특별자치도의 종량제 봉투 판매실적 현황을 제공합니다. - 본 데이터는 2012년 1월 1일부터 일일 기준으로 누적 업데이트 됩니다.",
+   "export": "가능",
+   "provider": "제주특별자치도",
+   "columns": [
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "base_date",
+     "ko": "판매일자",
+     "type": "STRING",
+     "note": "판매일자(YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "city_name",
+     "ko": "시구분",
+     "type": "STRING",
+     "note": "제주시, 서귀포시",
+     "unit": ""
+    },
+    {
+     "en": "emd_name",
+     "ko": "읍면동",
+     "type": "STRING",
+     "note": "행정동",
+     "unit": ""
+    },
+    {
+     "en": "wastebag_type",
+     "ko": "종량제봉투타입",
+     "type": "STRING",
+     "note": "가연성, 공공용, 불연성, 음식물, 재사용, 특수용",
+     "unit": ""
+    },
+    {
+     "en": "wastebag_liter",
+     "ko": "종량제봉투용량",
+     "type": "BIGINT",
+     "note": "2L, 3L, 5L, 10L, 20L, 30L, 40L, 50L, 100L",
+     "unit": ""
+    },
+    {
+     "en": "sale_count",
+     "ko": "종량제봉투판매건수",
+     "type": "BIGINT",
+     "note": "종량제봉투 판매건수 (건)",
+     "unit": "건"
+    },
+    {
+     "en": "sale_amount",
+     "ko": "종량제봉투판매금액",
+     "type": "BIGINT",
+     "note": "종량제봉투 판매금액 (원)",
+     "unit": "원"
+    }
+   ]
+  },
+  {
+   "id": "5-04",
+   "category": "환경",
+   "title": "대형폐기물 현황_제주시",
+   "description": "- 제주특별자치도 제주시의 대형 폐기물 현황을 제공합니다. - 본 데이터는 2010년 1월 1일부터 일일 기준으로 누적 업데이트 됩니다.",
+   "export": "가능",
+   "provider": "제주특별자치도",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "배출일자",
+     "type": "STRING",
+     "note": "배출일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "expected_date",
+     "ko": "배출예정일",
+     "type": "STRING",
+     "note": "배출예정일자 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "emd_name",
+     "ko": "판매지역구분",
+     "type": "STRING",
+     "note": "판매지역(읍면동 기준)",
+     "unit": ""
+    },
+    {
+     "en": "request_type",
+     "ko": "신청구분",
+     "type": "STRING",
+     "note": "온라인, 현장, 기타",
+     "unit": ""
+    },
+    {
+     "en": "pay_type",
+     "ko": "결제유형",
+     "type": "STRING",
+     "note": "카드, 현금, 기타",
+     "unit": ""
+    },
+    {
+     "en": "state",
+     "ko": "처리상태",
+     "type": "STRING",
+     "note": "보류, 수거대기, 수거물없음, 수거불가, 수거완료, 추가결제필요, 취소완료, 취소요망, 환불완료, 환불요청, 결제완료",
+     "unit": ""
+    },
+    {
+     "en": "waste_first_type",
+     "ko": "폐기물구분1",
+     "type": "STRING",
+     "note": "가구류, 가전류, 기타류",
+     "unit": ""
+    },
+    {
+     "en": "waste_second_type",
+     "ko": "폐기물구분2",
+     "type": "STRING",
+     "note": "목재, 일반, 혼합",
+     "unit": ""
+    },
+    {
+     "en": "waste_third_type",
+     "ko": "폐기물구분3",
+     "type": "STRING",
+     "note": "폐기물 한글명",
+     "unit": ""
+    },
+    {
+     "en": "size",
+     "ko": "폐기물규격",
+     "type": "STRING",
+     "note": "폐기물 규격",
+     "unit": ""
+    },
+    {
+     "en": "fee_amount",
+     "ko": "수수료",
+     "type": "INT",
+     "note": "수수료 (원)",
+     "unit": "원"
+    },
+    {
+     "en": "count",
+     "ko": "폐기물수량",
+     "type": "INT",
+     "note": "폐기물 수량 (개)",
+     "unit": "개"
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "5-05",
+   "category": "환경",
+   "title": "음식물쓰레기 배출현황_제주시",
+   "description": "- 제주특별자치도 제주시의 음식물쓰레기 배출현황을 제공합니다. - 본 데이터는 2016년 1월 1일부터 일일 기준으로 누적 업데이트 됩니다.",
+   "export": "가능",
+   "provider": "제주특별자치도(환경관리공단)",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "배출일시",
+     "type": "STRING",
+     "note": "배출일시 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "waster_grp",
+     "ko": "배출지명",
+     "type": "STRING",
+     "note": "배출지 한글명",
+     "unit": ""
+    },
+    {
+     "en": "tag_gno",
+     "ko": "태그관리번호",
+     "type": "STRING",
+     "note": "태그 일련번호",
+     "unit": ""
+    },
+    {
+     "en": "em_g",
+     "ko": "배출량",
+     "type": "INT",
+     "note": "음식물쓰레기 배출량 (g)",
+     "unit": ""
+    },
+    {
+     "en": "discount_yn",
+     "ko": "감면여부",
+     "type": "STRING",
+     "note": "감면, 비감면",
+     "unit": ""
+    },
+    {
+     "en": "em_amt",
+     "ko": "선불금액",
+     "type": "INT",
+     "note": "선불금액 (원)",
+     "unit": "원"
+    },
+    {
+     "en": "pay_type",
+     "ko": "선후불구분",
+     "type": "STRING",
+     "note": "선불, 후불",
+     "unit": ""
+    },
+    {
+     "en": "device_no",
+     "ko": "장비번호",
+     "type": "STRING",
+     "note": "태그 장비번호",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "id": "5-06",
+   "category": "환경",
+   "title": "음식물쓰레기 배출현황_서귀포시",
+   "description": "- 제주특별자치도 서귀포시의 음식물쓰레기 배출현황을 제공합니다. - 본 데이터는 2016년 1월 1일부터 일일 기준으로 누적 업데이트 됩니다.",
+   "export": "가능",
+   "provider": "제주특별자치도(환경관리공단)",
+   "columns": [
+    {
+     "en": "base_date",
+     "ko": "배출일시",
+     "type": "STRING",
+     "note": "배출일시 (YYYYMMDD)",
+     "unit": ""
+    },
+    {
+     "en": "pt_year",
+     "ko": "년",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "pt_month",
+     "ko": "월",
+     "type": "STRING",
+     "note": "파티션 컬럼 (SQL 검색시 검색조건)",
+     "unit": ""
+    },
+    {
+     "en": "waster_grp",
+     "ko": "배출지명",
+     "type": "STRING",
+     "note": "배출지 한글명",
+     "unit": ""
+    },
+    {
+     "en": "tag_gno",
+     "ko": "태그관리번호",
+     "type": "STRING",
+     "note": "태그 일련번호",
+     "unit": ""
+    },
+    {
+     "en": "em_g",
+     "ko": "배출량",
+     "type": "STRING",
+     "note": "음식물쓰레기 배출량 (g)",
+     "unit": ""
+    },
+    {
+     "en": "discount_yn",
+     "ko": "감면여부",
+     "type": "STRING",
+     "note": "감면, 비감면",
+     "unit": ""
+    },
+    {
+     "en": "em_amt",
+     "ko": "선불금액",
+     "type": "STRING",
+     "note": "선불금액 (원)",
+     "unit": "원"
+    },
+    {
+     "en": "pay_type",
+     "ko": "선후불구분",
+     "type": "STRING",
+     "note": "선불, 후불",
+     "unit": ""
+    },
+    {
+     "en": "device_no",
+     "ko": "장비번호",
+     "type": "STRING",
+     "note": "태그 장비번호",
+     "unit": ""
+    }
+   ]
+  }
+ ]
+}

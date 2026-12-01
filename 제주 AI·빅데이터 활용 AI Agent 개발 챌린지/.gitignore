@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/raw/
+data/*.duckdb
+data/*.building
+data/*.part
+data/external/
+dist/
+data/feedback.jsonl
+data/llm_usage.jsonl
+.env.*
+!.env.example
+samples/center_format/*.csv

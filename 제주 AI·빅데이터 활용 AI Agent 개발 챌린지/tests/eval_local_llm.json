@@ -1,0 +1,6 @@
+[
+  {"id":"card-filter","q":"2025년 상반기 중국인 카드 소비 월별 추이","expected":{"dataset":"card","analysis":"trend","filters":{"user_type":["중국"]},"start":"2025-01","end":"2025-06","time_grain":"month"}},
+  {"id":"menu-rank","q":"2024년 메뉴별 외식업 매출 상위 3개","expected":{"dataset":"menu","analysis":"breakdown","group_by":["menu"],"filters":{},"top_n":3,"start":"2024-01","end":"2024-12"}},
+  {"id":"outside-weather","q":"제주 내일 날씨 알려줘","out_of_scope":true},
+  {"id":"menu-synonym","q":"면 요리 외식 매출 추이","expected":{"dataset":"menu","analysis":"trend","filters":{"menu":["면류"]},"time_grain":"month"}}
+]

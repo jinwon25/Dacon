@@ -1,0 +1,22 @@
+[
+  {"q": "일본인 관광객 카드 결제 금액 추세 알려줘", "dataset": "card", "analysis": "trend", "filters": {"user_type": ["일본"]}},
+  {"q": "작년 오전 시간대 카드 이용금액", "dataset": "card", "analysis": "breakdown", "start": "2024-01", "end": "2024-12", "filters": {"time_type": ["오전"]}},
+  {"q": "2022년과 2023년 제주도민 카드 소비 추이", "dataset": "card", "analysis": "trend", "start": "2022-01", "end": "2023-12", "filters": {"user_type": ["제주도민"]}},
+  {"q": "50대 소비는 전년보다 줄었어?", "dataset": "card", "analysis": "compare_yoy", "filters": {"age_range": ["50대"]}},
+  {"q": "외국인 관광객 국적별 비중", "dataset": "card", "analysis": "share", "group_by": ["user_type"]},
+  {"q": "2025년 2분기 시간대별 결제 전년 동기 대비", "dataset": "card", "analysis": "compare_yoy", "start": "2025-04", "end": "2025-06", "group_by": ["time_type"]},
+  {"q": "점심 카드 소비 월별 흐름", "dataset": "card", "analysis": "trend", "filters": {"time_type": ["점심"]}},
+  {"q": "제주 방문객 와이파이 접속 연도별 추이", "dataset": "wifi", "analysis": "trend", "time_grain": "year"},
+  {"q": "2025년 9월 방문 형태별 와이파이 이용자", "dataset": "wifi", "analysis": "breakdown", "start": "2025-09", "end": "2025-09"},
+  {"q": "거주자 와이파이 이용 작년 대비 변화", "dataset": "wifi", "analysis": "compare_yoy", "filters": {"visit_type": ["거주"]}},
+  {"q": "면 요리 외식 매출 추이", "dataset": "menu", "analysis": "trend", "filters": {"menu": ["면류"]}},
+  {"q": "2024년 음식점 메뉴 매출 순위 top 3", "dataset": "menu", "analysis": "breakdown", "top_n": 3, "start": "2024-01", "end": "2024-12"},
+  {"q": "고기 구이 매출 2024년 전년 대비", "dataset": "menu", "analysis": "compare_yoy", "filters": {"menu": ["구이류"]}, "start": "2024-01", "end": "2024-12"},
+  {"q": "퇴근 시간 버스 승차 추이", "dataset": "bus", "analysis": "trend", "filters": {"hour_band": ["16시-18시"]}},
+  {"q": "어린이 버스 이용 2025년 전년 대비", "dataset": "bus", "analysis": "compare_yoy", "filters": {"user_type": ["어린이"]}, "start": "2025-01"},
+  {"q": "평일 버스 승차 인원 비중", "dataset": "bus", "analysis": "share"},
+  {"q": "2024년 7월 시간대별 버스 승차", "dataset": "bus", "analysis": "breakdown", "group_by": ["hour_band"], "start": "2024-07", "end": "2024-07"},
+  {"q": "281번 버스 승차 추이", "dataset": "bus_route", "analysis": "trend", "filters": {"route": ["281"]}},
+  {"q": "2023년 이용객이 가장 많은 버스 노선 상위 5", "dataset": "bus_route", "analysis": "breakdown", "group_by": ["route"], "top_n": 5, "start": "2023-01", "end": "2023-12"},
+  {"q": "환승 인원 2025년 상반기 전년 대비", "dataset": "bus_route", "analysis": "compare_yoy", "filters": {"act_type": ["환승"]}, "start": "2025-01", "end": "2025-06"}
+]

@@ -1,0 +1,22 @@
+# 물어봅서 화면 테마: 제주의 바다(청록)·현무암(짙은 회색)·해무(배경)에서 따온 색
+[theme]
+base = "light"
+primaryColor = "#0F7C80"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F4F3"
+textColor = "#23292B"
+# 서체는 src/jeju_agent/ui.py의 @font-face로 동봉한 Pretendard(static/fonts)를 쓴다.
+# (Streamlit 1.45는 theme.fontFaces를 지원하지 않음)
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+# 이 PC에서만 접속(같은 네트워크의 다른 기기에 노출하지 않음)
+address = "localhost"
+# static/ 폴더(동봉 서체)를 app/static/ 경로로 제공
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false

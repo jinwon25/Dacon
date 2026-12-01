@@ -1,0 +1,1210 @@
+[
+ {
+  "q": "2025년 상반기 내국인 관광객과 외국인 카드 소비가 작년보다 얼마나 줄었어?",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "card",
+     "analysis": "compare_yoy",
+     "group_by": [],
+     "filters": {
+      "user_type": [
+       "내국인",
+       "중국",
+       "일본",
+       "동남아",
+       "기타외국"
+      ]
+     },
+     "segment_dim": "user_type",
+     "segments": {
+      "내국인 관광객": [
+       "내국인"
+      ],
+      "외국인": [
+       "중국",
+       "일본",
+       "동남아",
+       "기타외국"
+      ]
+     },
+     "start": "2025-01",
+     "end": "2025-06",
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "외국인 카드 이용금액 월별 추이 보여줘",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "card",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {
+      "user_type": [
+       "중국",
+       "일본",
+       "동남아",
+       "기타외국"
+      ]
+     },
+     "segment_dim": "user_type",
+     "segments": {
+      "외국인": [
+       "중국",
+       "일본",
+       "동남아",
+       "기타외국"
+      ]
+     },
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "2024년 연령대별 카드 소비 비중",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "card",
+     "analysis": "share",
+     "group_by": [
+      "age_range"
+     ],
+     "filters": {},
+     "segment_dim": null,
+     "segments": {},
+     "start": "2024-01",
+     "end": "2024-12",
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "도민들 카드 결제 2024년 하반기 전년 대비 어땠어?",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "card",
+     "analysis": "compare_yoy",
+     "group_by": [
+      "user_type"
+     ],
+     "filters": {
+      "user_type": [
+       "제주도민"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": "2024-07",
+     "end": "2024-12",
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "중국인 관광객 소비 흐름",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "card",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {
+      "user_type": [
+       "중국"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "시간대별 카드 이용금액 순위",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "card",
+     "analysis": "breakdown",
+     "group_by": [
+      "time_type"
+     ],
+     "filters": {},
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": 10,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "2023년 국적별 외국인 카드 소비 비율",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "card",
+     "analysis": "share",
+     "group_by": [
+      "user_type"
+     ],
+     "filters": {
+      "user_type": [
+       "중국",
+       "일본",
+       "동남아",
+       "기타외국"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": "2023-01",
+     "end": "2023-12",
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "2025년 1분기 법인카드 사용 전년 동기 비교",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "card",
+     "analysis": "compare_yoy",
+     "group_by": [
+      "user_type"
+     ],
+     "filters": {
+      "user_type": [
+       "법인"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": "2025-01",
+     "end": "2025-03",
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "20대 카드 소비 연도별 추이",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "card",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {
+      "age_range": [
+       "20대"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "year",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "밤 시간대 소비가 작년 대비 늘었나?",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "card",
+     "analysis": "compare_yoy",
+     "group_by": [
+      "user_type"
+     ],
+     "filters": {
+      "time_type": [
+       "밤"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": "2024-01",
+     "end": "2024-12",
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "동남아 관광객 씀씀이 최근 6개월 전년 대비",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "card",
+     "analysis": "compare_yoy",
+     "group_by": [
+      "user_type"
+     ],
+     "filters": {
+      "user_type": [
+       "동남아"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": "-6m",
+     "end": null,
+     "time_grain": "month",
+     "top_n": 6,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "2024년 여름 내국인 관광객 카드 이용금액",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "card",
+     "analysis": "breakdown",
+     "group_by": [
+      "user_type"
+     ],
+     "filters": {
+      "user_type": [
+       "내국인"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": "2024-06",
+     "end": "2024-08",
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "고령층 카드 소비 추이",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "card",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {
+      "age_range": [
+       "60대",
+       "70대 이상"
+      ]
+     },
+     "segment_dim": "age_range",
+     "segments": {
+      "고령": [
+       "60대",
+       "70대 이상"
+      ]
+     },
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "와이파이 관광 방문 추이",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "wifi",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {
+      "visit_type": [
+       "관광"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "방문 형태별 와이파이 이용자 비중",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "wifi",
+     "analysis": "share",
+     "group_by": [
+      "visit_type"
+     ],
+     "filters": {},
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "2025년 와이파이 관광객 이용자 전년 대비",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "wifi",
+     "analysis": "compare_yoy",
+     "group_by": [
+      "visit_type"
+     ],
+     "filters": {
+      "visit_type": [
+       "관광"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": "2025-01",
+     "end": "2025-12",
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "출장으로 온 사람들 와이파이 이용 흐름",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "wifi",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {
+      "visit_type": [
+       "업무"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "마이스 방문자 연도별 와이파이 이용",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "wifi",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {
+      "visit_type": [
+       "국제회의 및 인센티브 투어"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "year",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "2024년 방문 목적별 와이파이 순위",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "wifi",
+     "analysis": "breakdown",
+     "group_by": [
+      "visit_type"
+     ],
+     "filters": {},
+     "segment_dim": null,
+     "segments": {},
+     "start": "2024-01",
+     "end": "2024-12",
+     "time_grain": "month",
+     "top_n": 10,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "2024년 메뉴별 외식업 매출 상위 5개",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "menu",
+     "analysis": "breakdown",
+     "group_by": [
+      "menu"
+     ],
+     "filters": {},
+     "segment_dim": null,
+     "segments": {},
+     "start": "2024-01",
+     "end": "2024-12",
+     "time_grain": "month",
+     "top_n": 5,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "회 매출 추이",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "menu",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {
+      "menu": [
+       "회류"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "외식업 메뉴별 매출 비중 2023년",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "menu",
+     "analysis": "share",
+     "group_by": [
+      "menu"
+     ],
+     "filters": {},
+     "segment_dim": null,
+     "segments": {},
+     "start": "2023-01",
+     "end": "2023-12",
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "2024년 하반기 음식점 메뉴 매출 전년 대비",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "menu",
+     "analysis": "compare_yoy",
+     "group_by": [
+      "menu"
+     ],
+     "filters": {},
+     "segment_dim": null,
+     "segments": {},
+     "start": "2024-07",
+     "end": "2024-12",
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "주류 매출 연도별로 보여줘",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "menu",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {
+      "menu": [
+       "주류"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "year",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "디저트 외식 매출 흐름",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "menu",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {
+      "menu": [
+       "빵/과자류",
+       "빙과류"
+      ]
+     },
+     "segment_dim": "menu",
+     "segments": {
+      "디저트": [
+       "빵/과자류",
+       "빙과류"
+      ]
+     },
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "버스 요일별 승차 인원",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "bus",
+     "analysis": "breakdown",
+     "group_by": [
+      "weekday"
+     ],
+     "filters": {},
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "청소년 버스 승차 추이",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "bus",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {
+      "user_type": [
+       "청소년"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "버스 시간대별 승차 인원 비중",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "bus",
+     "analysis": "share",
+     "group_by": [
+      "hour_band"
+     ],
+     "filters": {},
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "출근 시간 버스 이용 월별 추이",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "bus",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {
+      "hour_band": [
+       "07시-09시"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "어르신 버스 이용 2025년 전년 대비",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "bus",
+     "analysis": "compare_yoy",
+     "group_by": [
+      "hour_band"
+     ],
+     "filters": {
+      "user_type": [
+       "경로"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": "2025-01",
+     "end": "2025-12",
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "주말 버스 승차 인원 추이",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "bus",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {
+      "weekday": [
+       "토",
+       "일"
+      ]
+     },
+     "segment_dim": "weekday",
+     "segments": {
+      "주말": [
+       "토",
+       "일"
+      ]
+     },
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "2025년 3월 버스 이용자 유형별 승차",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "bus",
+     "analysis": "breakdown",
+     "group_by": [
+      "user_type"
+     ],
+     "filters": {},
+     "segment_dim": null,
+     "segments": {},
+     "start": "2025-03",
+     "end": "2025-03",
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "장애인 버스 이용 흐름",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "bus",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {
+      "user_type": [
+       "장애 일반",
+       "장애 동반"
+      ]
+     },
+     "segment_dim": "user_type",
+     "segments": {
+      "장애인": [
+       "장애 일반",
+       "장애 동반"
+      ]
+     },
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "202번 버스 이용 추이",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "bus_route",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {
+      "route": [
+       "202"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "노선별 버스 이용 순위 상위 10",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "bus_route",
+     "analysis": "breakdown",
+     "group_by": [
+      "route"
+     ],
+     "filters": {},
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": 10,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "버스 환승 인원 연도별 추이",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "bus_route",
+     "analysis": "trend",
+     "group_by": [
+      "act_type"
+     ],
+     "filters": {
+      "act_type": [
+       "환승"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "year",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "2024년 어떤 노선을 가장 많이 탔어?",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "bus_route",
+     "analysis": "breakdown",
+     "group_by": [
+      "route"
+     ],
+     "filters": {},
+     "segment_dim": null,
+     "segments": {},
+     "start": "2024-01",
+     "end": "2024-12",
+     "time_grain": "month",
+     "top_n": 10,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "201번 버스 2025년 상반기 전년 대비",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "bus_route",
+     "analysis": "compare_yoy",
+     "group_by": [
+      "act_type"
+     ],
+     "filters": {
+      "route": [
+       "201"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": "2025-01",
+     "end": "2025-06",
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "2019년부터 2021년까지 버스 노선 이용 추이",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "bus_route",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {},
+     "segment_dim": null,
+     "segments": {},
+     "start": "2019-01",
+     "end": "2021-12",
+     "time_grain": "month",
+     "top_n": null,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "하차 인원 많은 노선 상위 5개",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "bus_route",
+     "analysis": "breakdown",
+     "group_by": [
+      "route"
+     ],
+     "filters": {
+      "act_type": [
+       "하차"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": 5,
+     "order": "desc"
+    }
+   ],
+   "out_of_scope": false,
+   "note": ""
+  }
+ },
+ {
+  "q": "요즘 관광객들 씀씀이 어때? 작년이랑 비교해서",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "card",
+     "analysis": "compare_yoy",
+     "group_by": [],
+     "filters": {},
+     "segment_dim": "user_type",
+     "segments": {
+      "관광객": [
+       "내국인",
+       "중국",
+       "일본",
+       "동남아",
+       "기타외국"
+      ]
+     },
+     "start": "-6m",
+     "end": null,
+     "time_grain": "month",
+     "top_n": null
+    }
+   ],
+   "out_of_scope": false,
+   "note": "최근 6개월 관광객 카드 소비를 작년 같은 기간과 비교"
+  }
+ },
+ {
+  "q": "고깃집 장사 요새 잘 돼?",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "menu",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {
+      "menu": [
+       "구이류"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null
+    }
+   ],
+   "out_of_scope": false,
+   "note": "'고깃집'은 구이류 메뉴 매출 흐름으로 해석"
+  }
+ },
+ {
+  "q": "어르신들 버스 많이 타셔? 요일별로",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "bus",
+     "analysis": "breakdown",
+     "group_by": [
+      "weekday"
+     ],
+     "filters": {
+      "user_type": [
+       "경로"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null
+    }
+   ],
+   "out_of_scope": false,
+   "note": "경로(어르신) 버스 승차를 요일별로 비교"
+  }
+ },
+ {
+  "q": "주말에 버스 타는 사람 추이",
+  "plan": {
+   "steps": [
+    {
+     "dataset": "bus",
+     "analysis": "trend",
+     "group_by": [],
+     "filters": {
+      "weekday": [
+       "토",
+       "일"
+      ]
+     },
+     "segment_dim": null,
+     "segments": {},
+     "start": null,
+     "end": null,
+     "time_grain": "month",
+     "top_n": null
+    }
+   ],
+   "out_of_scope": false,
+   "note": "토·일요일 버스 승차 월별 흐름"
+  }
+ },
+ {
+  "q": "제주 인구 몇 명이야?",
+  "plan": {
+   "steps": [],
+   "out_of_scope": true,
+   "note": "인구 통계는 탑재 데이터(카드·와이파이·외식·버스)에 없습니다."
+  }
+ },
+ {
+  "q": "호텔 숙박비 얼마나 올랐어?",
+  "plan": {
+   "steps": [],
+   "out_of_scope": true,
+   "note": "숙박 요금 데이터는 탑재되어 있지 않습니다."
+  }
+ }
+]

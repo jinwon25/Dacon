@@ -8,9 +8,9 @@
 |---|---|
 | 대회 | 제주 AI·빅데이터 활용 AI Agent 개발 챌린지 |
 | 참가 형태 | 개인 |
+| DAKER 닉네임 | `munjwc25` |
+| 참가 결과 | **107위** (DAKER ‘내 참여 현황’ 기준) |
 | 제출 상태 | 2026년 11월 20일 최종 제출 |
-
-2026년 11월 27일 참가자 상호평가와 전문가 평가가 종료됐습니다. 공식 일정상 수상팀 발표는 11월 30일 예정입니다. [대회 일정](https://daker.ai/public/hackathons/jeju-ai-bigdata-agent-challenge)
 
 ## 접근 방법
 
@@ -18,4 +18,36 @@
 - **분석과 근거** — 해석한 조건을 검증한 뒤 DuckDB에서 집계합니다. 답변에는 결과표와 함께 데이터 출처, 집계 기간, 실제 사용한 SQL을 표시합니다.
 - **결과 해석** — 일부 날짜만 집계된 달이나 집계 기준이 달라졌을 가능성이 있는 구간을 표시해 전년 대비 수치를 읽을 때 참고할 수 있게 했습니다.
 
-[공식 대회 안내](https://daker.ai/public/hackathons/jeju-ai-bigdata-agent-challenge) · [전체 프로젝트](../README.md#전체-프로젝트)
+## 개발 결과
+
+2025년 1~6월 내국인 관광객의 카드 소비액은 전년 동기 대비 **22.3% 감소**했습니다. 같은 기간 공공 와이파이의 관광 이용자 수는 **36.5% 증가**했고 거주 이용자 수도 **30.6% 증가**했습니다. 이 지표들은 카드 표본과 와이파이 접속 환경의 영향을 받으므로 관광객 수 변화를 단정하기 어렵습니다. [분석 결과와 재현 방법](docs/findings.md) · [카드 이용금액](https://jejudatahub.net/data/view/data/502) · [방문 형태별 와이파이 이용자 수](https://jejudatahub.net/data/view/data/1049)
+
+개발 홀드아웃 20문항에서 규칙 기반은 19문항, 선택적 로컬 모델 보정을 적용했을 때는 20문항을 올바르게 해석했습니다. 질문 해석을 점검한 자체 평가입니다. [규칙 해석 평가](docs/eval_report.md)
+
+## 실행과 검증
+
+프로젝트 폴더에서 Python 3.11로 실행합니다. 데이터는 제주데이터허브의 각 상세 페이지에서 이용 조건을 확인한 후 받습니다.
+
+```bash
+python -m pip install -r requirements.txt
+python scripts/setup_data.py
+python -m streamlit run app.py
+```
+
+설치 스크립트가 요구하는 [노선별 버스 데이터 561번](https://jejudatahub.net/data/view/data/561)은 대회 중 일부 수치 누락으로 제공이 중단된 이력이 있습니다. 데이터 파일을 적법하게 확보했다면 `data/raw/561/`에 CSV를 두고 데이터 준비 명령을 다시 실행할 수 있습니다. 다른 데이터 ID도 같은 구조를 따릅니다. 실행 시 Ollama가 연결되어 있으면 Qwen3.5-4B를 사용할 수 있고, 연결이 없으면 규칙 기반 모드로 답합니다. [데이터 명세](docs/data_spec.md) · [환경변수 예시](.env.example)
+
+합성 데이터로 코드 검증을 실행할 수 있습니다.
+
+```bash
+python scripts/make_center_samples.py
+python -m pytest -q
+```
+
+| 경로 | 내용 |
+|---|---|
+| `app.py` | Streamlit 대화 화면, 브리핑, CSV 가져오기 |
+| `src/jeju_agent/` | 질문 해석, 데이터 사전, 읽기 전용 SQL 실행, 결과 검증과 설명 |
+| `scripts/` | 데이터 준비, 합성 예시 생성, 평가와 재현 |
+| `tests/` | 합성 DB를 사용하는 단위 테스트와 질문 평가셋 |
+
+이 프로젝트는 2026년 제주 AI·빅데이터 활용 AI Agent 개발 챌린지 제출작의 공개용 소스입니다. 데이터는 제공처에서 직접 받도록 구성했습니다. 참가자용 엑셀에서 대조한 센터 CSV 헤더 별칭은 공개본에서 제외했습니다. 화면은 시스템 서체로 표시됩니다. [공식 대회 안내](https://daker.ai/public/hackathons/jeju-ai-bigdata-agent-challenge) · [전체 프로젝트](../README.md#전체-프로젝트)
