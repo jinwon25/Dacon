@@ -47,4 +47,4 @@ Safe exceptions:
 - Shared caches intentionally designed for cross-request reuse and keyed correctly
 - Process-wide singletons that do not store request- or user-specific mutable data
 
-For static assets and config, see [Hoist Static I/O to Module Level](./server-hoist-static-io.md).
+For static assets and config, see [Hoist Static I/O to Module Level](/내가%20축구%20감독이라면/.agents/skills/react-best-practices/rules/server-hoist-static-io.md).

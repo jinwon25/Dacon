@@ -4,14 +4,12 @@
 
 ## 최종 결과
 
-> 최종 순위 **32위 / 607팀** (상위 5.3%). 시작 베이스라인 대비 LB MAE를 **10.7079 -> 9.86576**으로 낮췄고, 절대 개선 폭은 **-0.84214 MAE**입니다.
+최종 순위는 **32위 / 607팀**(상위 5.3%)이다. 리더보드에서 출고 지연 시간의 평균 절대 오차(MAE)를 베이스라인보다 **0.84214분** 줄였다.
 
 | | OOF MAE | LB MAE | 비고 |
 |---|---:|---:|---|
 | 시작 베이스라인 (3-모델 LightGBM) | 8.688 | 10.7079 | 첫 제출 |
 | **최종 mega-blend (19-모델)** | **8.4129** | **9.86576** | **32위 / 607팀** |
-
-평가 지표: 출고 지연 시간 예측 MAE (낮을수록 좋음). LB 개선 폭 **-0.84**.
 
 ---
 
@@ -26,7 +24,7 @@
 - **분포 이동 (핵심 어려움)**:
   - test의 layout_id 100개 중 train에도 있는 것은 50개뿐이다. 나머지 50개는 test에만 있다.
   - adversarial validation AUC = 1.0 (분류기가 train/test를 완벽 분리)
-  - OOF와 LB 점수 차이는 약 1.43으로 일정했다.
+  - 최종 모델의 OOF MAE는 8.4129분, LB MAE는 9.86576분이었다. 실험별 격차는 [제출 이력](docs/WORK_LOG.md)을 참고한다.
 
 ---
 
@@ -56,7 +54,7 @@
 ### 핵심 설계 결정
 
 1. **log1p 타겟**: 우측으로 치우친 분포 (mean 19, p99 121, max 716)에서 일관된 OOF 개선 (-0.06).
-2. **Sequence 모델 도입 (돌파구)**: GBDT만 쓰면 천장 \~OOF 8.44. 25 slot scenario를 1D CNN/GRU로 처리하니 OOF 8.49로 -0.05, LB 10.04→9.92 (-0.12). 본 대회의 결정적 점프.
+2. **시퀀스 모델 추가**: 25개 슬롯의 순서를 학습한 CNN을 GBDT 블렌드에 더하자 OOF MAE는 8.5905에서 8.4930으로, LB MAE는 10.0397에서 9.9235로 줄었다. 이후 BiGRU도 앙상블에 추가했다.
 3. **Mixup + SwapNoise + SmoothL1**: Verma 2019 Manifold Mixup + Jahrer 2017 SwapNoise + SmoothL1 (β=1.0). Mixup을 적용한 SeqCNN의 단독 OOF는 8.58로 기본 모델(8.70)보다 낮았다.
 4. **Global SLSQP 블렌드**: per-bin/isotonic 후처리는 LB 악화 (분포 이동 하 OOF 과적합). 단순 SLSQP(비음수 합=1) 가중치가 최선.
 
@@ -200,7 +198,7 @@ cp models/blend_final/submission.csv submissions/submission.csv
 2. **분포 이동 하 OOF/LB 괴리**
    - adversarial AUC=1.0이면 OOF에 강하게 fitting되는 후처리(per-bin, isotonic, stacking)는 LB 악화
    - 단순 평균 또는 global SLSQP만 사용하는 것이 안전
-   - LB-OOF gap 약 1.43은 일관됨 → OOF 개선 폭은 LB로 거의 그대로 전이
+   - OOF와 LB의 개선 폭은 제출마다 달랐다. 예를 들어 구간별 보정은 OOF를 낮췄지만 LB 오차는 커졌다.
 
 3. **Mixup의 효과 (regression on tabular sequences)**
    - Manifold Mixup (Verma 2019) + C-Mixup (Yao 2022)으로 SeqCNN OOF 8.70 → 8.58 (-0.12)
