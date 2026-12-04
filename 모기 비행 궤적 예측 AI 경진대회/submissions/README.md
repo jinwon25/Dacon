@@ -1,7 +1,7 @@
 # 최종 제출 레시피와 재현 코드
 
 기존 최종 결과: Private LB **0.703151 (2위)**.
-공개본에는 `rebuild.py`와 `CHECKSUMS.sha256` 등 설명·무결성 기록만 남깁니다. 행별 입력·출력 CSV 및 과거 제출 CSV는 이력에서도 제외했습니다. 체크섬 목록은 원 비공개 파일의 기록입니다.
+공개본에는 `rebuild.py`와 `CHECKSUMS.sha256` 등 설명·무결성 기록만 남깁니다. 행별 입력·출력 CSV 및 과거 제출 CSV는 이력에서도 제외했습니다. 체크섬 목록에는 공개하지 않은 원래 파일의 해시값을 기록했습니다.
 
 ```text
 cree_ens3 = mean(cree_xy2, cree_xy2s1, cree_xy2h3)

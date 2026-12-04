@@ -24,9 +24,9 @@
   - `layout_info.csv`: 300 layout의 정적 메타 (면적, 로봇 수, pack station 수 등)
 - **구조**: 각 시나리오 = 25개 시간 슬롯의 시계열. 동일 시나리오의 25 슬롯은 추론 시 동시 관측 가능 (공식 Q&A).
 - **분포 이동 (핵심 어려움)**:
-  - test의 layout_id 100개 중 50개만 train과 공유 (나머지 50개는 disjoint)
+  - test의 layout_id 100개 중 train에도 있는 것은 50개뿐이다. 나머지 50개는 test에만 있다.
   - adversarial validation AUC = 1.0 (분류기가 train/test를 완벽 분리)
-  - 결과: OOF와 LB 사이 약 1.43의 일관된 gap
+  - OOF와 LB 점수 차이는 약 1.43으로 일정했다.
 
 ---
 
@@ -57,7 +57,7 @@
 
 1. **log1p 타겟**: 우측으로 치우친 분포 (mean 19, p99 121, max 716)에서 일관된 OOF 개선 (-0.06).
 2. **Sequence 모델 도입 (돌파구)**: GBDT만 쓰면 천장 \~OOF 8.44. 25 slot scenario를 1D CNN/GRU로 처리하니 OOF 8.49로 -0.05, LB 10.04→9.92 (-0.12). 본 대회의 결정적 점프.
-3. **Mixup + SwapNoise + SmoothL1**: Verma 2019 Manifold Mixup + Jahrer 2017 SwapNoise + SmoothL1 (β=1.0). NN의 마지막 짜내기. Mixup SeqCNN은 단독 OOF 8.58 (vs vanilla 8.70).
+3. **Mixup + SwapNoise + SmoothL1**: Verma 2019 Manifold Mixup + Jahrer 2017 SwapNoise + SmoothL1 (β=1.0). Mixup을 적용한 SeqCNN의 단독 OOF는 8.58로 기본 모델(8.70)보다 낮았다.
 4. **Global SLSQP 블렌드**: per-bin/isotonic 후처리는 LB 악화 (분포 이동 하 OOF 과적합). 단순 SLSQP(비음수 합=1) 가중치가 최선.
 
 ### 시도했지만 효과 없음
