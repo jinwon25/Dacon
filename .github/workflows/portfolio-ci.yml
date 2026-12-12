@@ -37,3 +37,19 @@ jobs:
       - run: python scripts/audit_repository.py
       - run: python -m pytest -q
       - run: python -m pytest -q '../스마트 창고 출고 지연 예측 AI 경진대회/tests'
+  jeju-agent-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: 제주 AI·빅데이터 활용 AI Agent 개발 챌린지
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: '제주 AI·빅데이터 활용 AI Agent 개발 챌린지/requirements.txt'
+      - run: python -m pip install -r requirements.txt
+      - run: python scripts/make_center_samples.py
+      - run: python -m pytest -q
